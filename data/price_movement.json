@@ -1,117 +1,77 @@
 {
-  "updated": "Dec 29, 2026 07:57 AM PST",
-  "updated_iso": "2026-12-29T07:57:21.910639-08:00",
+  "updated": "Dec 30, 2026 07:13 AM PST",
+  "updated_iso": "2026-12-30T07:13:47.756645-08:00",
   "downStreaks": [
     {
-      "ticker": "NCLH",
-      "company": "Norwegian Cruise Line",
-      "price": 17.48,
-      "ma200": 17.89,
-      "vs200dPct": -2.3,
-      "rsi": 44.5,
+      "ticker": "NVR",
+      "company": "NVR Inc",
+      "price": 4725.6,
+      "ma200": 6144.65,
+      "vs200dPct": -23.1,
+      "rsi": 27.4,
       "rsiLabel": {
-        "label": "44.5",
-        "level": "weak"
+        "label": "27.4",
+        "level": "oversold"
       },
       "day1": {
-        "date": "2026-12-24",
-        "pct": -0.16,
-        "vol": 5854400
+        "date": "2026-12-28",
+        "pct": -0.24,
+        "vol": 27300
       },
       "day2": {
-        "date": "2026-12-28",
-        "pct": -2.98,
-        "vol": 20561200
+        "date": "2026-12-29",
+        "pct": -1.55,
+        "vol": 29100
       },
       "day3": {
-        "date": "2026-12-29",
-        "pct": -2.37,
-        "vol": 4068516
+        "date": "2026-12-30",
+        "pct": -0.93,
+        "vol": 3904
       },
-      "totalMove": -5.52,
-      "volVsAvg": -73.0,
+      "totalMove": -2.73,
+      "volVsAvg": -89.3,
       "volSignal": "light",
-      "avgVolume20d": 15044650,
+      "avgVolume20d": 36625,
       "allDown": true,
       "allUp": false,
       "signal": {
-        "name": "Possible Bottom",
-        "strength": 1,
-        "color": "amber",
-        "icon": "\u26a0\ufe0f",
-        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+        "name": "Strong Bottom",
+        "strength": 3,
+        "color": "green",
+        "icon": "\ud83d\udfe2",
+        "reason": "Down streak + light volume + RSI oversold + below 200d MA. High-conviction reversal candidate."
       }
     },
     {
       "ticker": "MU",
       "company": "Micron Technology",
-      "price": 730.76,
-      "ma200": 812.96,
-      "vs200dPct": -10.1,
-      "rsi": 46.7,
+      "price": 710.29,
+      "ma200": 814.21,
+      "vs200dPct": -12.8,
+      "rsi": 44.6,
       "rsiLabel": {
-        "label": "46.7",
-        "level": "neutral"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": -1.41,
-        "vol": 15601300
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": -1.81,
-        "vol": 24139400
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": -2.08,
-        "vol": 8715076
-      },
-      "totalMove": -5.3,
-      "volVsAvg": -75.8,
-      "volSignal": "light",
-      "avgVolume20d": 36008508,
-      "allDown": true,
-      "allUp": false,
-      "signal": {
-        "name": "Possible Bottom",
-        "strength": 1,
-        "color": "amber",
-        "icon": "\u26a0\ufe0f",
-        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
-      }
-    },
-    {
-      "ticker": "EL",
-      "company": "Estee Lauder",
-      "price": 101.24,
-      "ma200": 91.29,
-      "vs200dPct": 10.9,
-      "rsi": 38.3,
-      "rsiLabel": {
-        "label": "38.3",
+        "label": "44.6",
         "level": "weak"
       },
       "day1": {
-        "date": "2026-12-24",
-        "pct": -0.85,
-        "vol": 707200
+        "date": "2026-12-28",
+        "pct": -1.81,
+        "vol": 24320000
       },
       "day2": {
-        "date": "2026-12-28",
-        "pct": -1.7,
-        "vol": 2015700
+        "date": "2026-12-29",
+        "pct": -4.54,
+        "vol": 28677700
       },
       "day3": {
-        "date": "2026-12-29",
-        "pct": -1.04,
-        "vol": 203404
+        "date": "2026-12-30",
+        "pct": -0.29,
+        "vol": 5282065
       },
-      "totalMove": -3.59,
-      "volVsAvg": -93.3,
+      "totalMove": -6.65,
+      "volVsAvg": -85.1,
       "volSignal": "light",
-      "avgVolume20d": 3048355,
+      "avgVolume20d": 35428043,
       "allDown": true,
       "allUp": false,
       "signal": {
@@ -123,235 +83,115 @@
       }
     },
     {
-      "ticker": "GLW",
-      "company": "Corning",
-      "price": 105.41,
-      "ma200": 152.17,
-      "vs200dPct": -30.7,
+      "ticker": "FMC",
+      "company": "FMC Corp",
+      "price": 3.19,
+      "ma200": 10.18,
+      "vs200dPct": -68.7,
+      "rsi": 32.4,
+      "rsiLabel": {
+        "label": "32.4",
+        "level": "weak"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -1.47,
+        "vol": 5803900
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -2.4,
+        "vol": 5181100
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -2.15,
+        "vol": 640210
+      },
+      "totalMove": -6.02,
+      "volVsAvg": -90.9,
+      "volSignal": "light",
+      "avgVolume20d": 7062500,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "NFLX",
+      "company": "Netflix",
+      "price": 62.58,
+      "ma200": 76.5,
+      "vs200dPct": -18.2,
+      "rsi": 52.0,
+      "rsiLabel": {
+        "label": "52.0",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -1.51,
+        "vol": 26724600
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -2.43,
+        "vol": 33457700
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.71,
+        "vol": 3813031
+      },
+      "totalMove": -4.65,
+      "volVsAvg": -90.1,
+      "volSignal": "light",
+      "avgVolume20d": 38417651,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "NCLH",
+      "company": "Norwegian Cruise Line",
+      "price": 17.6,
+      "ma200": 17.88,
+      "vs200dPct": -1.6,
       "rsi": 45.4,
       "rsiLabel": {
         "label": "45.4",
         "level": "neutral"
       },
       "day1": {
-        "date": "2026-12-24",
-        "pct": -1.82,
-        "vol": 2258400
+        "date": "2026-12-28",
+        "pct": -2.98,
+        "vol": 20561200
       },
       "day2": {
-        "date": "2026-12-28",
-        "pct": -0.04,
-        "vol": 4168200
+        "date": "2026-12-29",
+        "pct": -1.62,
+        "vol": 15931300
       },
       "day3": {
-        "date": "2026-12-29",
-        "pct": -1.55,
-        "vol": 627533
+        "date": "2026-12-30",
+        "pct": -0.03,
+        "vol": 1426032
       },
-      "totalMove": -3.41,
-      "volVsAvg": -90.1,
+      "totalMove": -4.63,
+      "volVsAvg": -90.0,
       "volSignal": "light",
-      "avgVolume20d": 6352116,
-      "allDown": true,
-      "allUp": false,
-      "signal": {
-        "name": "Possible Bottom",
-        "strength": 1,
-        "color": "amber",
-        "icon": "\u26a0\ufe0f",
-        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
-      }
-    },
-    {
-      "ticker": "STZ",
-      "company": "Constellation Brands",
-      "price": 130.32,
-      "ma200": 137.04,
-      "vs200dPct": -4.9,
-      "rsi": 33.5,
-      "rsiLabel": {
-        "label": "33.5",
-        "level": "weak"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": -0.55,
-        "vol": 583200
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": -2.22,
-        "vol": 2615900
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": -0.45,
-        "vol": 305292
-      },
-      "totalMove": -3.22,
-      "volVsAvg": -82.9,
-      "volSignal": "light",
-      "avgVolume20d": 1789359,
-      "allDown": true,
-      "allUp": false,
-      "signal": {
-        "name": "Possible Bottom",
-        "strength": 1,
-        "color": "amber",
-        "icon": "\u26a0\ufe0f",
-        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
-      }
-    },
-    {
-      "ticker": "KEYS",
-      "company": "Keysight Technologies",
-      "price": 303.71,
-      "ma200": 325.96,
-      "vs200dPct": -6.8,
-      "rsi": 48.8,
-      "rsiLabel": {
-        "label": "48.8",
-        "level": "neutral"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": -1.67,
-        "vol": 655500
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": -0.1,
-        "vol": 730600
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": -1.17,
-        "vol": 66818
-      },
-      "totalMove": -2.95,
-      "volVsAvg": -94.9,
-      "volSignal": "light",
-      "avgVolume20d": 1302625,
-      "allDown": true,
-      "allUp": false,
-      "signal": {
-        "name": "Possible Bottom",
-        "strength": 1,
-        "color": "amber",
-        "icon": "\u26a0\ufe0f",
-        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
-      }
-    },
-    {
-      "ticker": "WDC",
-      "company": "Western Digital",
-      "price": 355.32,
-      "ma200": 428.55,
-      "vs200dPct": -17.1,
-      "rsi": 55.9,
-      "rsiLabel": {
-        "label": "55.9",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": -0.79,
-        "vol": 2781900
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": -0.36,
-        "vol": 4308400
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": -0.88,
-        "vol": 1063799
-      },
-      "totalMove": -2.03,
-      "volVsAvg": -81.4,
-      "volSignal": "light",
-      "avgVolume20d": 5716504,
-      "allDown": true,
-      "allUp": false,
-      "signal": {
-        "name": "Possible Bottom",
-        "strength": 1,
-        "color": "amber",
-        "icon": "\u26a0\ufe0f",
-        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
-      }
-    },
-    {
-      "ticker": "COO",
-      "company": "Cooper Companies",
-      "price": 58.08,
-      "ma200": 64.85,
-      "vs200dPct": -10.4,
-      "rsi": 43.1,
-      "rsiLabel": {
-        "label": "43.1",
-        "level": "weak"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": -0.12,
-        "vol": 823000
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": -0.88,
-        "vol": 1613500
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": -0.81,
-        "vol": 229731
-      },
-      "totalMove": -1.81,
-      "volVsAvg": -92.4,
-      "volSignal": "light",
-      "avgVolume20d": 3036311,
-      "allDown": true,
-      "allUp": false,
-      "signal": {
-        "name": "Possible Bottom",
-        "strength": 1,
-        "color": "amber",
-        "icon": "\u26a0\ufe0f",
-        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
-      }
-    },
-    {
-      "ticker": "TT",
-      "company": "Trane Technologies",
-      "price": 390.51,
-      "ma200": 447.18,
-      "vs200dPct": -12.7,
-      "rsi": 41.0,
-      "rsiLabel": {
-        "label": "41.0",
-        "level": "weak"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": -0.04,
-        "vol": 418600
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": -0.89,
-        "vol": 809800
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": -0.83,
-        "vol": 120490
-      },
-      "totalMove": -1.76,
-      "volVsAvg": -91.0,
-      "volSignal": "light",
-      "avgVolume20d": 1335819,
+      "avgVolume20d": 14244361,
       "allDown": true,
       "allUp": false,
       "signal": {
@@ -365,33 +205,33 @@
     {
       "ticker": "MOS",
       "company": "Mosaic",
-      "price": 22.19,
-      "ma200": 22.08,
-      "vs200dPct": 0.5,
-      "rsi": 59.4,
+      "price": 21.5,
+      "ma200": 22.05,
+      "vs200dPct": -2.5,
+      "rsi": 52.2,
       "rsiLabel": {
-        "label": "59.4",
-        "level": "strong"
+        "label": "52.2",
+        "level": "neutral"
       },
       "day1": {
-        "date": "2026-12-24",
-        "pct": -0.44,
-        "vol": 2416800
-      },
-      "day2": {
         "date": "2026-12-28",
         "pct": -0.36,
         "vol": 4404800
       },
-      "day3": {
+      "day2": {
         "date": "2026-12-29",
-        "pct": -0.67,
-        "vol": 453509
+        "pct": -1.25,
+        "vol": 3715100
       },
-      "totalMove": -1.47,
-      "volVsAvg": -96.3,
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -2.54,
+        "vol": 786477
+      },
+      "totalMove": -4.15,
+      "volVsAvg": -93.5,
       "volSignal": "light",
-      "avgVolume20d": 12281475,
+      "avgVolume20d": 12108188,
       "allDown": true,
       "allUp": false,
       "signal": {
@@ -403,10 +243,810 @@
       }
     },
     {
-      "ticker": "TTWO",
-      "company": "Take-Two Interactive",
-      "price": 208.63,
-      "ma200": 220.37,
+      "ticker": "META",
+      "company": "Meta",
+      "price": 713.21,
+      "ma200": 630.16,
+      "vs200dPct": 13.2,
+      "rsi": 59.8,
+      "rsiLabel": {
+        "label": "59.8",
+        "level": "strong"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -1.06,
+        "vol": 8710400
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.97,
+        "vol": 7700800
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -1.23,
+        "vol": 1622004
+      },
+      "totalMove": -3.25,
+      "volVsAvg": -87.3,
+      "volSignal": "light",
+      "avgVolume20d": 12721850,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "BKNG",
+      "company": "Booking Holdings",
+      "price": 148.27,
+      "ma200": 170.32,
+      "vs200dPct": -12.9,
+      "rsi": 45.0,
+      "rsiLabel": {
+        "label": "45.0",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.93,
+        "vol": 3552900
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -1.58,
+        "vol": 3544500
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.62,
+        "vol": 229579
+      },
+      "totalMove": -3.12,
+      "volVsAvg": -96.2,
+      "volSignal": "light",
+      "avgVolume20d": 6066013,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "BSX",
+      "company": "Boston Scientific",
+      "price": 45.6,
+      "ma200": 49.36,
+      "vs200dPct": -7.6,
+      "rsi": 52.9,
+      "rsiLabel": {
+        "label": "52.9",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.02,
+        "vol": 7721000
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -2.19,
+        "vol": 10117200
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.89,
+        "vol": 988409
+      },
+      "totalMove": -3.1,
+      "volVsAvg": -92.8,
+      "volSignal": "light",
+      "avgVolume20d": 13788385,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "GOOG",
+      "company": "Alphabet C",
+      "price": 280.31,
+      "ma200": 330.59,
+      "vs200dPct": -15.2,
+      "rsi": 48.7,
+      "rsiLabel": {
+        "label": "48.7",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -1.19,
+        "vol": 13593200
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -1.4,
+        "vol": 13776600
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.51,
+        "vol": 2221613
+      },
+      "totalMove": -3.1,
+      "volVsAvg": -88.7,
+      "volSignal": "light",
+      "avgVolume20d": 19611085,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet A",
+      "price": 284.14,
+      "ma200": 333.21,
+      "vs200dPct": -14.7,
+      "rsi": 48.9,
+      "rsiLabel": {
+        "label": "48.9",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.94,
+        "vol": 17073300
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -1.59,
+        "vol": 22901800
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.5,
+        "vol": 3055426
+      },
+      "totalMove": -3.02,
+      "volVsAvg": -89.7,
+      "volSignal": "light",
+      "avgVolume20d": 29611556,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "TFX",
+      "company": "Teleflex",
+      "price": 160.01,
+      "ma200": 135.36,
+      "vs200dPct": 18.2,
+      "rsi": 45.4,
+      "rsiLabel": {
+        "label": "45.4",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.95,
+        "vol": 431300
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -1.13,
+        "vol": 405100
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.73,
+        "vol": 7002
+      },
+      "totalMove": -2.81,
+      "volVsAvg": -98.8,
+      "volSignal": "light",
+      "avgVolume20d": 578490,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "BAX",
+      "company": "Baxter",
+      "price": 25.71,
+      "ma200": 22.57,
+      "vs200dPct": 13.9,
+      "rsi": 47.3,
+      "rsiLabel": {
+        "label": "47.3",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.49,
+        "vol": 4072100
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -1.56,
+        "vol": 3210800
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.71,
+        "vol": 241326
+      },
+      "totalMove": -2.76,
+      "volVsAvg": -94.6,
+      "volSignal": "light",
+      "avgVolume20d": 4510416,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "CCL",
+      "company": "Carnival",
+      "price": 29.76,
+      "ma200": 26.78,
+      "vs200dPct": 11.1,
+      "rsi": 52.5,
+      "rsiLabel": {
+        "label": "52.5",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -1.93,
+        "vol": 15698600
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.23,
+        "vol": 13190000
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.3,
+        "vol": 1360127
+      },
+      "totalMove": -2.47,
+      "volVsAvg": -92.7,
+      "volSignal": "light",
+      "avgVolume20d": 18648116,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "COO",
+      "company": "Cooper Companies",
+      "price": 57.65,
+      "ma200": 64.79,
+      "vs200dPct": -11.0,
+      "rsi": 41.4,
+      "rsiLabel": {
+        "label": "41.4",
+        "level": "weak"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.88,
+        "vol": 1613500
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.84,
+        "vol": 1426200
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.71,
+        "vol": 142356
+      },
+      "totalMove": -2.42,
+      "volVsAvg": -95.1,
+      "volSignal": "light",
+      "avgVolume20d": 2892212,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "GPN",
+      "company": "Global Payments",
+      "price": 88.33,
+      "ma200": 80.12,
+      "vs200dPct": 10.2,
+      "rsi": 46.5,
+      "rsiLabel": {
+        "label": "46.5",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.4,
+        "vol": 839200
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.92,
+        "vol": 927800
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.91,
+        "vol": 131001
+      },
+      "totalMove": -2.23,
+      "volVsAvg": -92.7,
+      "volSignal": "light",
+      "avgVolume20d": 1803450,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "EXPE",
+      "company": "Expedia",
+      "price": 230.67,
+      "ma200": 260.75,
+      "vs200dPct": -11.5,
+      "rsi": 39.7,
+      "rsiLabel": {
+        "label": "39.7",
+        "level": "weak"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -1.07,
+        "vol": 874500
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.35,
+        "vol": 712700
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.8,
+        "vol": 44733
+      },
+      "totalMove": -2.22,
+      "volVsAvg": -96.3,
+      "volSignal": "light",
+      "avgVolume20d": 1200591,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "INVH",
+      "company": "Invitation Homes",
+      "price": 27.38,
+      "ma200": 27.37,
+      "vs200dPct": 0.0,
+      "rsi": 54.0,
+      "rsiLabel": {
+        "label": "54.0",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.57,
+        "vol": 2936500
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -1.04,
+        "vol": 3769900
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.56,
+        "vol": 252626
+      },
+      "totalMove": -2.17,
+      "volVsAvg": -95.6,
+      "volSignal": "light",
+      "avgVolume20d": 5736266,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "KMB",
+      "company": "Kimberly-Clark",
+      "price": 101.13,
+      "ma200": 101.3,
+      "vs200dPct": -0.2,
+      "rsi": 39.0,
+      "rsiLabel": {
+        "label": "39.0",
+        "level": "weak"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.45,
+        "vol": 3971500
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -1.38,
+        "vol": 4511900
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.34,
+        "vol": 299914
+      },
+      "totalMove": -2.16,
+      "volVsAvg": -96.8,
+      "volSignal": "light",
+      "avgVolume20d": 9396645,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "ADBE",
+      "company": "Adobe",
+      "price": 204.84,
+      "ma200": 239.67,
+      "vs200dPct": -14.5,
+      "rsi": 40.1,
+      "rsiLabel": {
+        "label": "40.1",
+        "level": "weak"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.98,
+        "vol": 2834800
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -1.08,
+        "vol": 3097400
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.08,
+        "vol": 338005
+      },
+      "totalMove": -2.14,
+      "volVsAvg": -93.9,
+      "volSignal": "light",
+      "avgVolume20d": 5500255,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "ZBH",
+      "company": "Zimmer Biomet",
+      "price": 104.59,
+      "ma200": 94.01,
+      "vs200dPct": 11.3,
+      "rsi": 48.9,
+      "rsiLabel": {
+        "label": "48.9",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.56,
+        "vol": 1094400
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.65,
+        "vol": 1262100
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.71,
+        "vol": 42037
+      },
+      "totalMove": -1.93,
+      "volVsAvg": -97.6,
+      "volSignal": "light",
+      "avgVolume20d": 1754466,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "J",
+      "company": "Jacobs Solutions",
+      "price": 144.76,
+      "ma200": 136.09,
+      "vs200dPct": 6.4,
+      "rsi": 43.2,
+      "rsiLabel": {
+        "label": "43.2",
+        "level": "weak"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.52,
+        "vol": 686400
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -1.03,
+        "vol": 664000
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.36,
+        "vol": 19062
+      },
+      "totalMove": -1.92,
+      "volVsAvg": -97.3,
+      "volSignal": "light",
+      "avgVolume20d": 705963,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "RMD",
+      "company": "ResMed",
+      "price": 238.57,
+      "ma200": 220.51,
+      "vs200dPct": 8.2,
+      "rsi": 49.2,
+      "rsiLabel": {
+        "label": "49.2",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.81,
+        "vol": 869200
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.67,
+        "vol": 842200
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.44,
+        "vol": 24250
+      },
+      "totalMove": -1.92,
+      "volVsAvg": -97.4,
+      "volSignal": "light",
+      "avgVolume20d": 942752,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "RJF",
+      "company": "Raymond James",
+      "price": 151.94,
+      "ma200": 159.27,
+      "vs200dPct": -4.6,
+      "rsi": 40.7,
+      "rsiLabel": {
+        "label": "40.7",
+        "level": "weak"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.43,
+        "vol": 737700
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.93,
+        "vol": 669100
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.55,
+        "vol": 39515
+      },
+      "totalMove": -1.91,
+      "volVsAvg": -96.5,
+      "volSignal": "light",
+      "avgVolume20d": 1128030,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "F",
+      "company": "Ford",
+      "price": 12.51,
+      "ma200": 12.82,
+      "vs200dPct": -2.4,
+      "rsi": 58.8,
+      "rsiLabel": {
+        "label": "58.8",
+        "level": "strong"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -1.57,
+        "vol": 39260400
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.24,
+        "vol": 24593600
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.08,
+        "vol": 2198284
+      },
+      "totalMove": -1.89,
+      "volVsAvg": -95.7,
+      "volSignal": "light",
+      "avgVolume20d": 50565694,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "MAA",
+      "company": "Mid-America Apartment",
+      "price": 121.22,
+      "ma200": 123.9,
+      "vs200dPct": -2.2,
+      "rsi": 59.0,
+      "rsiLabel": {
+        "label": "59.0",
+        "level": "strong"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.33,
+        "vol": 853300
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.93,
+        "vol": 626500
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.62,
+        "vol": 52207
+      },
+      "totalMove": -1.89,
+      "volVsAvg": -94.7,
+      "volSignal": "light",
+      "avgVolume20d": 988265,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "SNPS",
+      "company": "Synopsys",
+      "price": 417.76,
+      "ma200": 441.09,
       "vs200dPct": -5.3,
       "rsi": 43.5,
       "rsiLabel": {
@@ -414,24 +1054,24 @@
         "level": "weak"
       },
       "day1": {
-        "date": "2026-12-24",
-        "pct": -0.02,
-        "vol": 849100
+        "date": "2026-12-28",
+        "pct": -1.24,
+        "vol": 1346000
       },
       "day2": {
-        "date": "2026-12-28",
-        "pct": -0.5,
-        "vol": 1404700
+        "date": "2026-12-29",
+        "pct": -0.18,
+        "vol": 1142000
       },
       "day3": {
-        "date": "2026-12-29",
-        "pct": -0.75,
-        "vol": 176001
+        "date": "2026-12-30",
+        "pct": -0.45,
+        "vol": 145381
       },
-      "totalMove": -1.27,
-      "volVsAvg": -94.2,
+      "totalMove": -1.88,
+      "volVsAvg": -93.3,
       "volSignal": "light",
-      "avgVolume20d": 3027370,
+      "avgVolume20d": 2160199,
       "allDown": true,
       "allUp": false,
       "signal": {
@@ -443,75 +1083,2875 @@
       }
     },
     {
-      "ticker": "JCI",
-      "company": "Johnson Controls",
-      "price": 141.28,
-      "ma200": 141.91,
-      "vs200dPct": -0.4,
-      "rsi": 52.4,
+      "ticker": "SHW",
+      "company": "Sherwin-Williams",
+      "price": 340.42,
+      "ma200": 330.95,
+      "vs200dPct": 2.9,
+      "rsi": 45.0,
       "rsiLabel": {
-        "label": "52.4",
+        "label": "45.0",
         "level": "neutral"
       },
       "day1": {
-        "date": "2026-12-24",
-        "pct": -0.2,
-        "vol": 1770000
+        "date": "2026-12-28",
+        "pct": -0.59,
+        "vol": 710800
       },
       "day2": {
-        "date": "2026-12-28",
-        "pct": -0.24,
-        "vol": 1709000
+        "date": "2026-12-29",
+        "pct": -0.37,
+        "vol": 1029200
       },
       "day3": {
-        "date": "2026-12-29",
-        "pct": -0.53,
-        "vol": 126169
+        "date": "2026-12-30",
+        "pct": -0.9,
+        "vol": 52754
       },
-      "totalMove": -0.97,
-      "volVsAvg": -96.9,
-      "volSignal": "light",
-      "avgVolume20d": 4096333,
-      "allDown": true,
-      "allUp": false,
-      "signal": {
-        "name": "Possible Bottom",
-        "strength": 1,
-        "color": "amber",
-        "icon": "\u26a0\ufe0f",
-        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
-      }
-    },
-    {
-      "ticker": "TDY",
-      "company": "Teledyne Technologies",
-      "price": 665.37,
-      "ma200": 634.53,
-      "vs200dPct": 4.9,
-      "rsi": 54.5,
-      "rsiLabel": {
-        "label": "54.5",
-        "level": "neutral"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": -0.4,
-        "vol": 135500
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": -0.08,
-        "vol": 188600
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": -0.2,
-        "vol": 9911
-      },
-      "totalMove": -0.68,
+      "totalMove": -1.86,
       "volVsAvg": -96.1,
       "volSignal": "light",
-      "avgVolume20d": 256995,
+      "avgVolume20d": 1358047,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "LYV",
+      "company": "Live Nation",
+      "price": 193.93,
+      "ma200": 173.59,
+      "vs200dPct": 11.7,
+      "rsi": 58.2,
+      "rsiLabel": {
+        "label": "58.2",
+        "level": "strong"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -1.1,
+        "vol": 1881900
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.49,
+        "vol": 2234600
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.23,
+        "vol": 149078
+      },
+      "totalMove": -1.81,
+      "volVsAvg": -94.2,
+      "volSignal": "light",
+      "avgVolume20d": 2582343,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "VTRS",
+      "company": "Viatris",
+      "price": 19.23,
+      "ma200": 16.82,
+      "vs200dPct": 14.3,
+      "rsi": 44.6,
+      "rsiLabel": {
+        "label": "44.6",
+        "level": "weak"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -1.02,
+        "vol": 5371600
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.46,
+        "vol": 8923700
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.31,
+        "vol": 373377
+      },
+      "totalMove": -1.8,
+      "volVsAvg": -95.5,
+      "volSignal": "light",
+      "avgVolume20d": 8338548,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "UDR",
+      "company": "UDR Inc",
+      "price": 38.03,
+      "ma200": 36.05,
+      "vs200dPct": 5.5,
+      "rsi": 62.4,
+      "rsiLabel": {
+        "label": "62.4",
+        "level": "strong"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.23,
+        "vol": 2352600
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.83,
+        "vol": 1972800
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.7,
+        "vol": 81903
+      },
+      "totalMove": -1.77,
+      "volVsAvg": -97.7,
+      "volSignal": "light",
+      "avgVolume20d": 3564895,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "CARR",
+      "company": "Carrier Global",
+      "price": 50.1,
+      "ma200": 59.74,
+      "vs200dPct": -16.1,
+      "rsi": 41.8,
+      "rsiLabel": {
+        "label": "41.8",
+        "level": "weak"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.67,
+        "vol": 4688900
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.22,
+        "vol": 4114600
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.85,
+        "vol": 246682
+      },
+      "totalMove": -1.74,
+      "volVsAvg": -96.8,
+      "volSignal": "light",
+      "avgVolume20d": 7800774,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "AMP",
+      "company": "Ameriprise Financial",
+      "price": 477.06,
+      "ma200": 491.47,
+      "vs200dPct": -2.9,
+      "rsi": 45.2,
+      "rsiLabel": {
+        "label": "45.2",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.52,
+        "vol": 394000
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.62,
+        "vol": 274500
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.5,
+        "vol": 17753
+      },
+      "totalMove": -1.64,
+      "volVsAvg": -96.5,
+      "volSignal": "light",
+      "avgVolume20d": 504402,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "GE",
+      "company": "GE Aerospace",
+      "price": 353.76,
+      "ma200": 324.84,
+      "vs200dPct": 8.9,
+      "rsi": 59.3,
+      "rsiLabel": {
+        "label": "59.3",
+        "level": "strong"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.12,
+        "vol": 2958600
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -1.33,
+        "vol": 3109800
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.2,
+        "vol": 195419
+      },
+      "totalMove": -1.64,
+      "volVsAvg": -95.4,
+      "volSignal": "light",
+      "avgVolume20d": 4263640,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "COF",
+      "company": "Capital One",
+      "price": 169.15,
+      "ma200": 194.57,
+      "vs200dPct": -13.1,
+      "rsi": 36.0,
+      "rsiLabel": {
+        "label": "36.0",
+        "level": "weak"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.32,
+        "vol": 2585400
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -1.02,
+        "vol": 2247400
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.25,
+        "vol": 191982
+      },
+      "totalMove": -1.6,
+      "volVsAvg": -95.6,
+      "volSignal": "light",
+      "avgVolume20d": 4394529,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "HBAN",
+      "company": "Huntington Bancshares",
+      "price": 13.38,
+      "ma200": 15.76,
+      "vs200dPct": -15.1,
+      "rsi": 42.3,
+      "rsiLabel": {
+        "label": "42.3",
+        "level": "weak"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.81,
+        "vol": 15861200
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.3,
+        "vol": 14083900
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.45,
+        "vol": 1380432
+      },
+      "totalMove": -1.55,
+      "volVsAvg": -95.5,
+      "volSignal": "light",
+      "avgVolume20d": 30971111,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "TROW",
+      "company": "T. Rowe Price",
+      "price": 93.69,
+      "ma200": 102.18,
+      "vs200dPct": -8.3,
+      "rsi": 36.6,
+      "rsiLabel": {
+        "label": "36.6",
+        "level": "weak"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.24,
+        "vol": 1450500
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.54,
+        "vol": 1353100
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.73,
+        "vol": 99027
+      },
+      "totalMove": -1.51,
+      "volVsAvg": -94.4,
+      "volSignal": "light",
+      "avgVolume20d": 1754946,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "ISRG",
+      "company": "Intuitive Surgical",
+      "price": 431.84,
+      "ma200": 418.31,
+      "vs200dPct": 3.2,
+      "rsi": 54.7,
+      "rsiLabel": {
+        "label": "54.7",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.43,
+        "vol": 1110200
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.9,
+        "vol": 1550100
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.15,
+        "vol": 145636
+      },
+      "totalMove": -1.48,
+      "volVsAvg": -92.8,
+      "volSignal": "light",
+      "avgVolume20d": 2026476,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "NWSA",
+      "company": "News Corp A",
+      "price": 26.48,
+      "ma200": 27.24,
+      "vs200dPct": -2.8,
+      "rsi": 49.3,
+      "rsiLabel": {
+        "label": "49.3",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.26,
+        "vol": 3854000
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.63,
+        "vol": 2274200
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.58,
+        "vol": 217539
+      },
+      "totalMove": -1.48,
+      "volVsAvg": -93.1,
+      "volSignal": "light",
+      "avgVolume20d": 3170961,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "VRTX",
+      "company": "Vertex Pharmaceuticals",
+      "price": 517.73,
+      "ma200": 492.02,
+      "vs200dPct": 5.2,
+      "rsi": 44.2,
+      "rsiLabel": {
+        "label": "44.2",
+        "level": "weak"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.55,
+        "vol": 655400
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.05,
+        "vol": 685000
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.86,
+        "vol": 60600
+      },
+      "totalMove": -1.47,
+      "volVsAvg": -94.6,
+      "volSignal": "light",
+      "avgVolume20d": 1119285,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "TT",
+      "company": "Trane Technologies",
+      "price": 391.55,
+      "ma200": 447.05,
+      "vs200dPct": -12.4,
+      "rsi": 41.6,
+      "rsiLabel": {
+        "label": "41.6",
+        "level": "weak"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.89,
+        "vol": 809800
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.35,
+        "vol": 812800
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.22,
+        "vol": 65570
+      },
+      "totalMove": -1.46,
+      "volVsAvg": -94.9,
+      "volSignal": "light",
+      "avgVolume20d": 1282613,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "IVZ",
+      "company": "Invesco",
+      "price": 27.89,
+      "ma200": 28.05,
+      "vs200dPct": -0.6,
+      "rsi": 47.9,
+      "rsiLabel": {
+        "label": "47.9",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.71,
+        "vol": 2529000
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.14,
+        "vol": 2925800
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.61,
+        "vol": 111302
+      },
+      "totalMove": -1.45,
+      "volVsAvg": -97.8,
+      "volSignal": "light",
+      "avgVolume20d": 5081180,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "PYPL",
+      "company": "PayPal",
+      "price": 56.35,
+      "ma200": 51.82,
+      "vs200dPct": 8.7,
+      "rsi": 50.3,
+      "rsiLabel": {
+        "label": "50.3",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.63,
+        "vol": 4923500
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.56,
+        "vol": 4825500
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.26,
+        "vol": 455958
+      },
+      "totalMove": -1.45,
+      "volVsAvg": -94.5,
+      "volSignal": "light",
+      "avgVolume20d": 8335037,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "CCI",
+      "company": "Crown Castle",
+      "price": 90.57,
+      "ma200": 80.25,
+      "vs200dPct": 12.9,
+      "rsi": 63.7,
+      "rsiLabel": {
+        "label": "63.7",
+        "level": "strong"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.07,
+        "vol": 1805900
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.93,
+        "vol": 1685400
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.45,
+        "vol": 128669
+      },
+      "totalMove": -1.44,
+      "volVsAvg": -95.2,
+      "volSignal": "light",
+      "avgVolume20d": 2665133,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "QCOM",
+      "company": "Qualcomm",
+      "price": 162.52,
+      "ma200": 172.05,
+      "vs200dPct": -5.5,
+      "rsi": 49.4,
+      "rsiLabel": {
+        "label": "49.4",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.27,
+        "vol": 4262600
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.81,
+        "vol": 4101600
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.34,
+        "vol": 376305
+      },
+      "totalMove": -1.43,
+      "volVsAvg": -95.8,
+      "volSignal": "light",
+      "avgVolume20d": 8886605,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "SCHW",
+      "company": "Charles Schwab",
+      "price": 94.18,
+      "ma200": 95.89,
+      "vs200dPct": -1.8,
+      "rsi": 54.2,
+      "rsiLabel": {
+        "label": "54.2",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.36,
+        "vol": 3964300
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.29,
+        "vol": 3470800
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.78,
+        "vol": 456612
+      },
+      "totalMove": -1.43,
+      "volVsAvg": -95.2,
+      "volSignal": "light",
+      "avgVolume20d": 9563125,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "HD",
+      "company": "Home Depot",
+      "price": 327.83,
+      "ma200": 323.97,
+      "vs200dPct": 1.2,
+      "rsi": 39.2,
+      "rsiLabel": {
+        "label": "39.2",
+        "level": "weak"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.26,
+        "vol": 2129600
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.36,
+        "vol": 2982300
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.77,
+        "vol": 251852
+      },
+      "totalMove": -1.38,
+      "volVsAvg": -93.1,
+      "volSignal": "light",
+      "avgVolume20d": 3643572,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "STE",
+      "company": "Steris",
+      "price": 248.96,
+      "ma200": 224.77,
+      "vs200dPct": 10.8,
+      "rsi": 46.9,
+      "rsiLabel": {
+        "label": "46.9",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.48,
+        "vol": 303900
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.64,
+        "vol": 271600
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.25,
+        "vol": 17093
+      },
+      "totalMove": -1.37,
+      "volVsAvg": -97.1,
+      "volSignal": "light",
+      "avgVolume20d": 596869,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "STT",
+      "company": "State Street",
+      "price": 156.66,
+      "ma200": 165.04,
+      "vs200dPct": -5.1,
+      "rsi": 44.1,
+      "rsiLabel": {
+        "label": "44.1",
+        "level": "weak"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.04,
+        "vol": 1711300
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.97,
+        "vol": 1018700
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.35,
+        "vol": 47461
+      },
+      "totalMove": -1.36,
+      "volVsAvg": -97.4,
+      "volSignal": "light",
+      "avgVolume20d": 1803928,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "DHI",
+      "company": "D.R. Horton",
+      "price": 129.74,
+      "ma200": 144.61,
+      "vs200dPct": -10.3,
+      "rsi": 34.0,
+      "rsiLabel": {
+        "label": "34.0",
+        "level": "weak"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.21,
+        "vol": 1694900
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.56,
+        "vol": 1573700
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.57,
+        "vol": 108747
+      },
+      "totalMove": -1.33,
+      "volVsAvg": -95.4,
+      "volSignal": "light",
+      "avgVolume20d": 2370962,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "GPC",
+      "company": "Genuine Parts",
+      "price": 117.94,
+      "ma200": 116.7,
+      "vs200dPct": 1.1,
+      "rsi": 45.8,
+      "rsiLabel": {
+        "label": "45.8",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.69,
+        "vol": 901000
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.4,
+        "vol": 718200
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.24,
+        "vol": 64124
+      },
+      "totalMove": -1.32,
+      "volVsAvg": -95.3,
+      "volSignal": "light",
+      "avgVolume20d": 1366866,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "NWS",
+      "company": "News Corp B",
+      "price": 30.02,
+      "ma200": 30.72,
+      "vs200dPct": -2.3,
+      "rsi": 53.1,
+      "rsiLabel": {
+        "label": "53.1",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.23,
+        "vol": 559000
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.79,
+        "vol": 547200
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.28,
+        "vol": 36296
+      },
+      "totalMove": -1.3,
+      "volVsAvg": -96.6,
+      "volSignal": "light",
+      "avgVolume20d": 1056529,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "MS",
+      "company": "Morgan Stanley",
+      "price": 166.51,
+      "ma200": 192.76,
+      "vs200dPct": -13.6,
+      "rsi": 43.8,
+      "rsiLabel": {
+        "label": "43.8",
+        "level": "weak"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.42,
+        "vol": 3230700
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.69,
+        "vol": 3988700
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.16,
+        "vol": 232960
+      },
+      "totalMove": -1.28,
+      "volVsAvg": -96.0,
+      "volSignal": "light",
+      "avgVolume20d": 5758633,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "VTR",
+      "company": "Ventas",
+      "price": 91.94,
+      "ma200": 87.3,
+      "vs200dPct": 5.3,
+      "rsi": 60.9,
+      "rsiLabel": {
+        "label": "60.9",
+        "level": "strong"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.77,
+        "vol": 1496900
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.19,
+        "vol": 3321400
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.31,
+        "vol": 84312
+      },
+      "totalMove": -1.28,
+      "volVsAvg": -97.3,
+      "volSignal": "light",
+      "avgVolume20d": 3167420,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "XYL",
+      "company": "Xylem",
+      "price": 97.28,
+      "ma200": 109.2,
+      "vs200dPct": -10.9,
+      "rsi": 51.4,
+      "rsiLabel": {
+        "label": "51.4",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.15,
+        "vol": 1139400
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.17,
+        "vol": 1224800
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.93,
+        "vol": 77186
+      },
+      "totalMove": -1.26,
+      "volVsAvg": -96.2,
+      "volSignal": "light",
+      "avgVolume20d": 2050479,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "ESS",
+      "company": "Essex Property",
+      "price": 278.66,
+      "ma200": 270.98,
+      "vs200dPct": 2.8,
+      "rsi": 57.3,
+      "rsiLabel": {
+        "label": "57.3",
+        "level": "strong"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.02,
+        "vol": 226300
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.84,
+        "vol": 268800
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.36,
+        "vol": 18439
+      },
+      "totalMove": -1.22,
+      "volVsAvg": -96.2,
+      "volSignal": "light",
+      "avgVolume20d": 482206,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "MAS",
+      "company": "Masco",
+      "price": 76.7,
+      "ma200": 73.06,
+      "vs200dPct": 5.0,
+      "rsi": 34.0,
+      "rsiLabel": {
+        "label": "34.0",
+        "level": "weak"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.67,
+        "vol": 1312400
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.05,
+        "vol": 1808600
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.47,
+        "vol": 31263
+      },
+      "totalMove": -1.19,
+      "volVsAvg": -98.7,
+      "volSignal": "light",
+      "avgVolume20d": 2341773,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "PSA",
+      "company": "Public Storage",
+      "price": 323.37,
+      "ma200": 304.97,
+      "vs200dPct": 6.0,
+      "rsi": 47.2,
+      "rsiLabel": {
+        "label": "47.2",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.47,
+        "vol": 453400
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.09,
+        "vol": 454500
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.61,
+        "vol": 30255
+      },
+      "totalMove": -1.17,
+      "volVsAvg": -95.5,
+      "volSignal": "light",
+      "avgVolume20d": 675727,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "IR",
+      "company": "Ingersoll Rand",
+      "price": 84.43,
+      "ma200": 79.74,
+      "vs200dPct": 5.9,
+      "rsi": 50.6,
+      "rsiLabel": {
+        "label": "50.6",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.12,
+        "vol": 1317300
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.29,
+        "vol": 1120000
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.75,
+        "vol": 71324
+      },
+      "totalMove": -1.16,
+      "volVsAvg": -97.8,
+      "volSignal": "light",
+      "avgVolume20d": 3236806,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "URI",
+      "company": "United Rentals",
+      "price": 1126.22,
+      "ma200": 1017.75,
+      "vs200dPct": 10.7,
+      "rsi": 54.8,
+      "rsiLabel": {
+        "label": "54.8",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.2,
+        "vol": 199900
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.47,
+        "vol": 248400
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.49,
+        "vol": 11908
+      },
+      "totalMove": -1.15,
+      "volVsAvg": -97.4,
+      "volSignal": "light",
+      "avgVolume20d": 458210,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "DE",
+      "company": "Deere & Co",
+      "price": 633.93,
+      "ma200": 617.19,
+      "vs200dPct": 2.7,
+      "rsi": 47.8,
+      "rsiLabel": {
+        "label": "47.8",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.31,
+        "vol": 553100
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.5,
+        "vol": 488400
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.34,
+        "vol": 52105
+      },
+      "totalMove": -1.14,
+      "volVsAvg": -94.1,
+      "volSignal": "light",
+      "avgVolume20d": 876365,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "PHM",
+      "company": "PulteGroup",
+      "price": 112.63,
+      "ma200": 122.05,
+      "vs200dPct": -7.7,
+      "rsi": 35.0,
+      "rsiLabel": {
+        "label": "35.0",
+        "level": "weak"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.11,
+        "vol": 1051800
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.33,
+        "vol": 1138200
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.71,
+        "vol": 49039
+      },
+      "totalMove": -1.14,
+      "volVsAvg": -97.4,
+      "volSignal": "light",
+      "avgVolume20d": 1857406,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "BWA",
+      "company": "BorgWarner",
+      "price": 49.47,
+      "ma200": 59.52,
+      "vs200dPct": -16.9,
+      "rsi": 48.0,
+      "rsiLabel": {
+        "label": "48.0",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.38,
+        "vol": 1254800
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.48,
+        "vol": 1994200
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.22,
+        "vol": 34771
+      },
+      "totalMove": -1.08,
+      "volVsAvg": -98.6,
+      "volSignal": "light",
+      "avgVolume20d": 2481798,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "EW",
+      "company": "Edwards Lifesciences",
+      "price": 104.98,
+      "ma200": 90.04,
+      "vs200dPct": 16.6,
+      "rsi": 51.5,
+      "rsiLabel": {
+        "label": "51.5",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.69,
+        "vol": 2148600
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.09,
+        "vol": 1712400
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.3,
+        "vol": 88954
+      },
+      "totalMove": -1.08,
+      "volVsAvg": -97.4,
+      "volSignal": "light",
+      "avgVolume20d": 3397662,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "FITB",
+      "company": "Fifth Third Bancorp",
+      "price": 46.76,
+      "ma200": 51.5,
+      "vs200dPct": -9.2,
+      "rsi": 38.5,
+      "rsiLabel": {
+        "label": "38.5",
+        "level": "weak"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.13,
+        "vol": 4267000
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.32,
+        "vol": 3654500
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.64,
+        "vol": 457325
+      },
+      "totalMove": -1.08,
+      "volVsAvg": -93.1,
+      "volSignal": "light",
+      "avgVolume20d": 6661216,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "CAT",
+      "company": "Caterpillar",
+      "price": 582.71,
+      "ma200": 779.48,
+      "vs200dPct": -25.2,
+      "rsi": 51.6,
+      "rsiLabel": {
+        "label": "51.6",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.42,
+        "vol": 1971300
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.39,
+        "vol": 1343100
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.22,
+        "vol": 138319
+      },
+      "totalMove": -1.03,
+      "volVsAvg": -95.0,
+      "volSignal": "light",
+      "avgVolume20d": 2745955,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "CNP",
+      "company": "CenterPoint Energy",
+      "price": 40.42,
+      "ma200": 40.96,
+      "vs200dPct": -1.3,
+      "rsi": 50.7,
+      "rsiLabel": {
+        "label": "50.7",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.1,
+        "vol": 2702900
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.27,
+        "vol": 2802400
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.65,
+        "vol": 197729
+      },
+      "totalMove": -1.02,
+      "volVsAvg": -96.7,
+      "volSignal": "light",
+      "avgVolume20d": 5996771,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "GS",
+      "company": "Goldman Sachs",
+      "price": 810.83,
+      "ma200": 936.46,
+      "vs200dPct": -13.4,
+      "rsi": 45.8,
+      "rsiLabel": {
+        "label": "45.8",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.22,
+        "vol": 974500
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.46,
+        "vol": 1276400
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.34,
+        "vol": 115747
+      },
+      "totalMove": -1.02,
+      "volVsAvg": -93.8,
+      "volSignal": "light",
+      "avgVolume20d": 1861207,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "MNST",
+      "company": "Monster Beverage",
+      "price": 44.08,
+      "ma200": 43.92,
+      "vs200dPct": 0.4,
+      "rsi": 49.7,
+      "rsiLabel": {
+        "label": "49.7",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.38,
+        "vol": 5534800
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.09,
+        "vol": 7079000
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.53,
+        "vol": 246453
+      },
+      "totalMove": -1.0,
+      "volVsAvg": -97.6,
+      "volSignal": "light",
+      "avgVolume20d": 10175652,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "BAC",
+      "company": "Bank of America",
+      "price": 46.99,
+      "ma200": 53.59,
+      "vs200dPct": -12.3,
+      "rsi": 48.3,
+      "rsiLabel": {
+        "label": "48.3",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.46,
+        "vol": 17951300
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.08,
+        "vol": 17732300
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.42,
+        "vol": 1679396
+      },
+      "totalMove": -0.97,
+      "volVsAvg": -96.0,
+      "volSignal": "light",
+      "avgVolume20d": 41756589,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "AAPL",
+      "company": "Apple",
+      "price": 342.42,
+      "ma200": 313.3,
+      "vs200dPct": 9.3,
+      "rsi": 49.5,
+      "rsiLabel": {
+        "label": "49.5",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.55,
+        "vol": 22996200
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.1,
+        "vol": 20664300
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.29,
+        "vol": 2289696
+      },
+      "totalMove": -0.94,
+      "volVsAvg": -94.2,
+      "volSignal": "light",
+      "avgVolume20d": 39296779,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "SRE",
+      "company": "Sempra",
+      "price": 78.61,
+      "ma200": 85.67,
+      "vs200dPct": -8.2,
+      "rsi": 48.3,
+      "rsiLabel": {
+        "label": "48.3",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.21,
+        "vol": 3157800
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.38,
+        "vol": 3761400
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.33,
+        "vol": 172542
+      },
+      "totalMove": -0.92,
+      "volVsAvg": -96.6,
+      "volSignal": "light",
+      "avgVolume20d": 5034757,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "PG",
+      "company": "Procter & Gamble",
+      "price": 174.89,
+      "ma200": 150.89,
+      "vs200dPct": 15.9,
+      "rsi": 57.4,
+      "rsiLabel": {
+        "label": "57.4",
+        "level": "strong"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.65,
+        "vol": 6007800
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.02,
+        "vol": 5013700
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.24,
+        "vol": 330349
+      },
+      "totalMove": -0.91,
+      "volVsAvg": -96.0,
+      "volSignal": "light",
+      "avgVolume20d": 8237232,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "USB",
+      "company": "U.S. Bancorp",
+      "price": 53.09,
+      "ma200": 57.62,
+      "vs200dPct": -7.9,
+      "rsi": 39.8,
+      "rsiLabel": {
+        "label": "39.8",
+        "level": "weak"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.17,
+        "vol": 5205000
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.28,
+        "vol": 5286800
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.43,
+        "vol": 469826
+      },
+      "totalMove": -0.88,
+      "volVsAvg": -94.2,
+      "volSignal": "light",
+      "avgVolume20d": 8146721,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "AEE",
+      "company": "Ameren",
+      "price": 108.78,
+      "ma200": 107.74,
+      "vs200dPct": 1.0,
+      "rsi": 48.5,
+      "rsiLabel": {
+        "label": "48.5",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.24,
+        "vol": 1027000
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.17,
+        "vol": 868500
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.46,
+        "vol": 50656
+      },
+      "totalMove": -0.87,
+      "volVsAvg": -97.7,
+      "volSignal": "light",
+      "avgVolume20d": 2208417,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "PCG",
+      "company": "PG&E",
+      "price": 14.88,
+      "ma200": 15.56,
+      "vs200dPct": -4.4,
+      "rsi": 60.3,
+      "rsiLabel": {
+        "label": "60.3",
+        "level": "strong"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.2,
+        "vol": 12660700
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.2,
+        "vol": 13380600
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.47,
+        "vol": 647336
+      },
+      "totalMove": -0.87,
+      "volVsAvg": -97.6,
+      "volSignal": "light",
+      "avgVolume20d": 26693941,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "IDXX",
+      "company": "IDEXX Laboratories",
+      "price": 725.87,
+      "ma200": 584.85,
+      "vs200dPct": 24.1,
+      "rsi": 61.0,
+      "rsiLabel": {
+        "label": "61.0",
+        "level": "strong"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.28,
+        "vol": 152100
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.12,
+        "vol": 180100
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.46,
+        "vol": 17710
+      },
+      "totalMove": -0.86,
+      "volVsAvg": -95.8,
+      "volSignal": "light",
+      "avgVolume20d": 423165,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "CFG",
+      "company": "Citizens Financial",
+      "price": 55.45,
+      "ma200": 64.33,
+      "vs200dPct": -13.8,
+      "rsi": 38.5,
+      "rsiLabel": {
+        "label": "38.5",
+        "level": "weak"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.2,
+        "vol": 3096900
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.11,
+        "vol": 2174500
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.54,
+        "vol": 123130
+      },
+      "totalMove": -0.84,
+      "volVsAvg": -97.2,
+      "volSignal": "light",
+      "avgVolume20d": 4471206,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "DTE",
+      "company": "DTE Energy",
+      "price": 136.65,
+      "ma200": 137.47,
+      "vs200dPct": -0.6,
+      "rsi": 56.4,
+      "rsiLabel": {
+        "label": "56.4",
+        "level": "strong"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.27,
+        "vol": 745600
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.17,
+        "vol": 887200
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.39,
+        "vol": 21159
+      },
+      "totalMove": -0.83,
+      "volVsAvg": -98.2,
+      "volSignal": "light",
+      "avgVolume20d": 1204052,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "C",
+      "company": "Citigroup",
+      "price": 111.3,
+      "ma200": 125.96,
+      "vs200dPct": -11.6,
+      "rsi": 45.3,
+      "rsiLabel": {
+        "label": "45.3",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.15,
+        "vol": 6795100
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.33,
+        "vol": 4815100
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.34,
+        "vol": 559287
+      },
+      "totalMove": -0.82,
+      "volVsAvg": -94.7,
+      "volSignal": "light",
+      "avgVolume20d": 10518319,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "MTB",
+      "company": "M&T Bank",
+      "price": 190.5,
+      "ma200": 219.31,
+      "vs200dPct": -13.1,
+      "rsi": 35.1,
+      "rsiLabel": {
+        "label": "35.1",
+        "level": "weak"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.12,
+        "vol": 693600
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.23,
+        "vol": 623600
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.47,
+        "vol": 62814
+      },
+      "totalMove": -0.82,
+      "volVsAvg": -94.0,
+      "volSignal": "light",
+      "avgVolume20d": 1044980,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "WFC",
+      "company": "Wells Fargo",
+      "price": 79.18,
+      "ma200": 81.8,
+      "vs200dPct": -3.2,
+      "rsi": 49.7,
+      "rsiLabel": {
+        "label": "49.7",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.29,
+        "vol": 7267400
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.35,
+        "vol": 7985600
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.18,
+        "vol": 894966
+      },
+      "totalMove": -0.82,
+      "volVsAvg": -93.1,
+      "volSignal": "light",
+      "avgVolume20d": 12922533,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "KEY",
+      "company": "KeyCorp",
+      "price": 18.02,
+      "ma200": 20.84,
+      "vs200dPct": -13.5,
+      "rsi": 37.1,
+      "rsiLabel": {
+        "label": "37.1",
+        "level": "weak"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.11,
+        "vol": 8836600
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.17,
+        "vol": 7341700
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.52,
+        "vol": 769174
+      },
+      "totalMove": -0.8,
+      "volVsAvg": -95.1,
+      "volSignal": "light",
+      "avgVolume20d": 15543858,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "PFG",
+      "company": "Principal Financial",
+      "price": 98.71,
+      "ma200": 104.88,
+      "vs200dPct": -5.9,
+      "rsi": 43.7,
+      "rsiLabel": {
+        "label": "43.7",
+        "level": "weak"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.1,
+        "vol": 751900
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.13,
+        "vol": 802900
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.54,
+        "vol": 39802
+      },
+      "totalMove": -0.78,
+      "volVsAvg": -97.8,
+      "volSignal": "light",
+      "avgVolume20d": 1796765,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "ATO",
+      "company": "Atmos Energy",
+      "price": 165.71,
+      "ma200": 171.09,
+      "vs200dPct": -3.1,
+      "rsi": 45.3,
+      "rsiLabel": {
+        "label": "45.3",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.09,
+        "vol": 475000
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.23,
+        "vol": 527900
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.43,
+        "vol": 29830
+      },
+      "totalMove": -0.74,
+      "volVsAvg": -97.4,
+      "volSignal": "light",
+      "avgVolume20d": 1149776,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "LNT",
+      "company": "Alliant Energy",
+      "price": 70.78,
+      "ma200": 70.32,
+      "vs200dPct": 0.7,
+      "rsi": 48.6,
+      "rsiLabel": {
+        "label": "48.6",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.13,
+        "vol": 1407400
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.35,
+        "vol": 1696300
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.27,
+        "vol": 104347
+      },
+      "totalMove": -0.74,
+      "volVsAvg": -95.5,
+      "volSignal": "light",
+      "avgVolume20d": 2335747,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "FTV",
+      "company": "Fortive",
+      "price": 64.59,
+      "ma200": 60.47,
+      "vs200dPct": 6.8,
+      "rsi": 48.6,
+      "rsiLabel": {
+        "label": "48.6",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.02,
+        "vol": 891400
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.11,
+        "vol": 1263700
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.58,
+        "vol": 53318
+      },
+      "totalMove": -0.71,
+      "volVsAvg": -97.6,
+      "volSignal": "light",
+      "avgVolume20d": 2262075,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "NTRS",
+      "company": "Northern Trust",
+      "price": 155.45,
+      "ma200": 168.04,
+      "vs200dPct": -7.5,
+      "rsi": 40.5,
+      "rsiLabel": {
+        "label": "40.5",
+        "level": "weak"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.02,
+        "vol": 686500
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.14,
+        "vol": 540800
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.54,
+        "vol": 20883
+      },
+      "totalMove": -0.7,
+      "volVsAvg": -98.0,
+      "volSignal": "light",
+      "avgVolume20d": 1039514,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "PEG",
+      "company": "Public Service Enterprise",
+      "price": 75.07,
+      "ma200": 75.1,
+      "vs200dPct": -0.0,
+      "rsi": 56.6,
+      "rsiLabel": {
+        "label": "56.6",
+        "level": "strong"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.11,
+        "vol": 2376600
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.11,
+        "vol": 1940900
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.46,
+        "vol": 104305
+      },
+      "totalMove": -0.68,
+      "volVsAvg": -96.6,
+      "volSignal": "light",
+      "avgVolume20d": 3094225,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "BLK",
+      "company": "BlackRock",
+      "price": 1134.35,
+      "ma200": 1070.69,
+      "vs200dPct": 5.9,
+      "rsi": 52.5,
+      "rsiLabel": {
+        "label": "52.5",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.04,
+        "vol": 405600
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.23,
+        "vol": 474400
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.4,
+        "vol": 20683
+      },
+      "totalMove": -0.67,
+      "volVsAvg": -97.0,
+      "volSignal": "light",
+      "avgVolume20d": 690549,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "ZION",
+      "company": "Zions Bancorporation",
+      "price": 56.08,
+      "ma200": 63.35,
+      "vs200dPct": -11.5,
+      "rsi": 36.6,
+      "rsiLabel": {
+        "label": "36.6",
+        "level": "weak"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.11,
+        "vol": 1202200
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.32,
+        "vol": 987800
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.25,
+        "vol": 195799
+      },
+      "totalMove": -0.67,
+      "volVsAvg": -90.0,
+      "volSignal": "light",
+      "avgVolume20d": 1950814,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "EVRG",
+      "company": "Evergy",
+      "price": 84.12,
+      "ma200": 82.15,
+      "vs200dPct": 2.4,
+      "rsi": 49.4,
+      "rsiLabel": {
+        "label": "49.4",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.14,
+        "vol": 1858100
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.15,
+        "vol": 1407300
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.3,
+        "vol": 55289
+      },
+      "totalMove": -0.59,
+      "volVsAvg": -97.6,
+      "volSignal": "light",
+      "avgVolume20d": 2306304,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "WAB",
+      "company": "Wabtec",
+      "price": 289.17,
+      "ma200": 276.39,
+      "vs200dPct": 4.6,
+      "rsi": 51.7,
+      "rsiLabel": {
+        "label": "51.7",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.26,
+        "vol": 521700
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.04,
+        "vol": 572300
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.26,
+        "vol": 154272
+      },
+      "totalMove": -0.57,
+      "volVsAvg": -80.7,
+      "volSignal": "light",
+      "avgVolume20d": 799808,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "L",
+      "company": "Loews",
+      "price": 105.79,
+      "ma200": 109.41,
+      "vs200dPct": -3.3,
+      "rsi": 45.4,
+      "rsiLabel": {
+        "label": "45.4",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.08,
+        "vol": 710900
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.08,
+        "vol": 674600
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.36,
+        "vol": 31180
+      },
+      "totalMove": -0.53,
+      "volVsAvg": -97.2,
+      "volSignal": "light",
+      "avgVolume20d": 1123769,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "EXR",
+      "company": "Extra Space Storage",
+      "price": 158.32,
+      "ma200": 142.27,
+      "vs200dPct": 11.3,
+      "rsi": 57.6,
+      "rsiLabel": {
+        "label": "57.6",
+        "level": "strong"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.08,
+        "vol": 675200
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.01,
+        "vol": 929400
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.42,
+        "vol": 39470
+      },
+      "totalMove": -0.51,
+      "volVsAvg": -96.5,
+      "volSignal": "light",
+      "avgVolume20d": 1115583,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "DUK",
+      "company": "Duke Energy",
+      "price": 128.63,
+      "ma200": 123.39,
+      "vs200dPct": 4.2,
+      "rsi": 53.7,
+      "rsiLabel": {
+        "label": "53.7",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.03,
+        "vol": 2357300
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.15,
+        "vol": 2559400
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.22,
+        "vol": 110997
+      },
+      "totalMove": -0.4,
+      "volVsAvg": -97.2,
+      "volSignal": "light",
+      "avgVolume20d": 3914684,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "JPM",
+      "company": "JPMorgan Chase",
+      "price": 310.57,
+      "ma200": 324.75,
+      "vs200dPct": -4.4,
+      "rsi": 47.6,
+      "rsiLabel": {
+        "label": "47.6",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.03,
+        "vol": 4110700
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.07,
+        "vol": 5222400
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.2,
+        "vol": 347232
+      },
+      "totalMove": -0.3,
+      "volVsAvg": -95.7,
+      "volSignal": "light",
+      "avgVolume20d": 8034816,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "V",
+      "company": "Visa",
+      "price": 446.35,
+      "ma200": 362.98,
+      "vs200dPct": 23.0,
+      "rsi": 65.4,
+      "rsiLabel": {
+        "label": "65.4",
+        "level": "strong"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.07,
+        "vol": 3209000
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.04,
+        "vol": 4069600
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.12,
+        "vol": 362177
+      },
+      "totalMove": -0.24,
+      "volVsAvg": -93.4,
+      "volSignal": "light",
+      "avgVolume20d": 5456303,
+      "allDown": true,
+      "allUp": false,
+      "signal": {
+        "name": "Possible Bottom",
+        "strength": 1,
+        "color": "amber",
+        "icon": "\u26a0\ufe0f",
+        "reason": "Down streak + light volume. RSI not yet oversold \u2014 confirm before acting."
+      }
+    },
+    {
+      "ticker": "AMZN",
+      "company": "Amazon",
+      "price": 273.98,
+      "ma200": 251.85,
+      "vs200dPct": 8.8,
+      "rsi": 63.4,
+      "rsiLabel": {
+        "label": "63.4",
+        "level": "strong"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": -0.06,
+        "vol": 21316400
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": -0.02,
+        "vol": 18740300
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": -0.0,
+        "vol": 3035455
+      },
+      "totalMove": -0.08,
+      "volVsAvg": -91.5,
+      "volSignal": "light",
+      "avgVolume20d": 35789007,
       "allDown": true,
       "allUp": false,
       "signal": {
@@ -525,1435 +3965,35 @@
   ],
   "upStreaks": [
     {
-      "ticker": "TPR",
-      "company": "Tapestry",
-      "price": 132.34,
-      "ma200": 132.96,
-      "vs200dPct": -0.5,
-      "rsi": 62.6,
-      "rsiLabel": {
-        "label": "62.6",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 5.79,
-        "vol": 2372200
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.75,
-        "vol": 4406900
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 1.15,
-        "vol": 542339
-      },
-      "totalMove": 7.69,
-      "volVsAvg": -79.1,
-      "volSignal": "light",
-      "avgVolume20d": 2596771,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "NWL",
-      "company": "Newell Brands",
-      "price": 5.68,
-      "ma200": 5.0,
-      "vs200dPct": 13.6,
-      "rsi": 51.7,
-      "rsiLabel": {
-        "label": "51.7",
-        "level": "neutral"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 1.87,
-        "vol": 2430600
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 3.86,
-        "vol": 3714500
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.53,
-        "vol": 458950
-      },
-      "totalMove": 6.26,
-      "volVsAvg": -93.8,
-      "volSignal": "light",
-      "avgVolume20d": 7378012,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "DOW",
-      "company": "Dow Inc",
-      "price": 26.97,
-      "ma200": 31.59,
-      "vs200dPct": -14.6,
-      "rsi": 45.6,
-      "rsiLabel": {
-        "label": "45.6",
-        "level": "neutral"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 1.28,
-        "vol": 4468600
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 2.23,
-        "vol": 5764000
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 1.22,
-        "vol": 1387461
-      },
-      "totalMove": 4.73,
-      "volVsAvg": -83.7,
-      "volSignal": "light",
-      "avgVolume20d": 8509738,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
       "ticker": "FTNT",
       "company": "Fortinet",
-      "price": 207.64,
-      "ma200": 143.01,
-      "vs200dPct": 45.2,
-      "rsi": 75.2,
+      "price": 215.27,
+      "ma200": 143.67,
+      "vs200dPct": 49.8,
+      "rsi": 77.8,
       "rsiLabel": {
-        "label": "75.2",
+        "label": "77.8",
         "level": "overbought"
       },
       "day1": {
-        "date": "2026-12-24",
-        "pct": 1.37,
-        "vol": 2230100
-      },
-      "day2": {
         "date": "2026-12-28",
         "pct": 0.32,
         "vol": 2739200
       },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 2.39,
-        "vol": 908244
-      },
-      "totalMove": 4.08,
-      "volVsAvg": -85.5,
-      "volSignal": "light",
-      "avgVolume20d": 6259252,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "IP",
-      "company": "International Paper",
-      "price": 30.72,
-      "ma200": 34.38,
-      "vs200dPct": -10.6,
-      "rsi": 49.5,
-      "rsiLabel": {
-        "label": "49.5",
-        "level": "neutral"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 1.86,
-        "vol": 2947500
-      },
       "day2": {
-        "date": "2026-12-28",
-        "pct": 1.5,
-        "vol": 3157200
+        "date": "2026-12-29",
+        "pct": 2.57,
+        "vol": 4321200
       },
       "day3": {
-        "date": "2026-12-29",
-        "pct": 0.56,
-        "vol": 658062
+        "date": "2026-12-30",
+        "pct": 3.49,
+        "vol": 1066305
       },
-      "totalMove": 3.91,
-      "volVsAvg": -91.0,
+      "totalMove": 6.39,
+      "volVsAvg": -83.0,
       "volSignal": "light",
-      "avgVolume20d": 7341378,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "MOH",
-      "company": "Molina Healthcare",
-      "price": 231.03,
-      "ma200": 195.49,
-      "vs200dPct": 18.2,
-      "rsi": 63.1,
-      "rsiLabel": {
-        "label": "63.1",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 2.89,
-        "vol": 239600
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.83,
-        "vol": 457200
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.11,
-        "vol": 82152
-      },
-      "totalMove": 3.83,
-      "volVsAvg": -86.7,
-      "volSignal": "light",
-      "avgVolume20d": 616862,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "CHTR",
-      "company": "Charter Communications",
-      "price": 185.93,
-      "ma200": 151.56,
-      "vs200dPct": 22.7,
-      "rsi": 69.6,
-      "rsiLabel": {
-        "label": "69.6",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 2.95,
-        "vol": 965600
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.56,
-        "vol": 1675800
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.23,
-        "vol": 192044
-      },
-      "totalMove": 3.75,
-      "volVsAvg": -92.8,
-      "volSignal": "light",
-      "avgVolume20d": 2653957,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "LYB",
-      "company": "LyondellBasell",
-      "price": 48.46,
-      "ma200": 62.19,
-      "vs200dPct": -22.1,
-      "rsi": 38.4,
-      "rsiLabel": {
-        "label": "38.4",
-        "level": "weak"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 0.71,
-        "vol": 2140500
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.74,
-        "vol": 2969900
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 2.06,
-        "vol": 662132
-      },
-      "totalMove": 3.51,
-      "volVsAvg": -88.9,
-      "volSignal": "light",
-      "avgVolume20d": 5946566,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "WYNN",
-      "company": "Wynn Resorts",
-      "price": 81.49,
-      "ma200": 92.57,
-      "vs200dPct": -12.0,
-      "rsi": 48.9,
-      "rsiLabel": {
-        "label": "48.9",
-        "level": "neutral"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 2.51,
-        "vol": 1090900
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.32,
-        "vol": 1376200
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.44,
-        "vol": 158889
-      },
-      "totalMove": 3.28,
-      "volVsAvg": -89.1,
-      "volSignal": "light",
-      "avgVolume20d": 1463784,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "APA",
-      "company": "APA Corp",
-      "price": 42.92,
-      "ma200": 40.56,
-      "vs200dPct": 5.8,
-      "rsi": 50.1,
-      "rsiLabel": {
-        "label": "50.1",
-        "level": "neutral"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 0.82,
-        "vol": 1660900
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 1.17,
-        "vol": 2974500
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 1.23,
-        "vol": 767325
-      },
-      "totalMove": 3.21,
-      "volVsAvg": -85.6,
-      "volSignal": "light",
-      "avgVolume20d": 5319581,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "CVX",
-      "company": "Chevron",
-      "price": 214.83,
-      "ma200": 196.58,
-      "vs200dPct": 9.3,
-      "rsi": 59.8,
-      "rsiLabel": {
-        "label": "59.8",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 0.59,
-        "vol": 2123300
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 1.66,
-        "vol": 6161600
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.76,
-        "vol": 975986
-      },
-      "totalMove": 3.01,
-      "volVsAvg": -86.9,
-      "volSignal": "light",
-      "avgVolume20d": 7447684,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "DPZ",
-      "company": "Domino's Pizza",
-      "price": 382.76,
-      "ma200": 329.99,
-      "vs200dPct": 16.0,
-      "rsi": 73.5,
-      "rsiLabel": {
-        "label": "73.5",
-        "level": "overbought"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 1.74,
-        "vol": 312400
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.47,
-        "vol": 461700
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.62,
-        "vol": 80327
-      },
-      "totalMove": 2.83,
-      "volVsAvg": -85.8,
-      "volSignal": "light",
-      "avgVolume20d": 564986,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "COP",
-      "company": "ConocoPhillips",
-      "price": 139.14,
-      "ma200": 125.44,
-      "vs200dPct": 10.9,
-      "rsi": 59.4,
-      "rsiLabel": {
-        "label": "59.4",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 0.64,
-        "vol": 2183100
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 1.02,
-        "vol": 3573100
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 1.1,
-        "vol": 1288460
-      },
-      "totalMove": 2.76,
-      "volVsAvg": -80.1,
-      "volSignal": "light",
-      "avgVolume20d": 6489013,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "FANG",
-      "company": "Diamondback Energy",
-      "price": 176.86,
-      "ma200": 189.86,
-      "vs200dPct": -6.8,
-      "rsi": 51.3,
-      "rsiLabel": {
-        "label": "51.3",
-        "level": "neutral"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 1.61,
-        "vol": 662100
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.03,
-        "vol": 1181400
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 1.06,
-        "vol": 209070
-      },
-      "totalMove": 2.7,
-      "volVsAvg": -89.3,
-      "volSignal": "light",
-      "avgVolume20d": 1952753,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "CF",
-      "company": "CF Industries",
-      "price": 112.53,
-      "ma200": 118.81,
-      "vs200dPct": -5.3,
-      "rsi": 48.4,
-      "rsiLabel": {
-        "label": "48.4",
-        "level": "neutral"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 1.03,
-        "vol": 506100
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.76,
-        "vol": 1022200
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.87,
-        "vol": 150243
-      },
-      "totalMove": 2.66,
-      "volVsAvg": -92.4,
-      "volSignal": "light",
-      "avgVolume20d": 1986107,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "OXY",
-      "company": "Occidental Petroleum",
-      "price": 53.31,
-      "ma200": 56.66,
-      "vs200dPct": -5.9,
-      "rsi": 51.8,
-      "rsiLabel": {
-        "label": "51.8",
-        "level": "neutral"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 1.17,
-        "vol": 2742700
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.99,
-        "vol": 5392700
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.48,
-        "vol": 1073563
-      },
-      "totalMove": 2.64,
-      "volVsAvg": -86.4,
-      "volSignal": "light",
-      "avgVolume20d": 7869968,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "VFC",
-      "company": "VF Corp",
-      "price": 18.06,
-      "ma200": 16.78,
-      "vs200dPct": 7.6,
-      "rsi": 46.1,
-      "rsiLabel": {
-        "label": "46.1",
-        "level": "neutral"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 1.19,
-        "vol": 2457600
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.5,
-        "vol": 4519900
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.75,
-        "vol": 721748
-      },
-      "totalMove": 2.45,
-      "volVsAvg": -90.4,
-      "volSignal": "light",
-      "avgVolume20d": 7509402,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "HAL",
-      "company": "Halliburton",
-      "price": 31.25,
-      "ma200": 34.9,
-      "vs200dPct": -10.5,
-      "rsi": 54.6,
-      "rsiLabel": {
-        "label": "54.6",
-        "level": "neutral"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 1.64,
-        "vol": 2388600
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.52,
-        "vol": 4448600
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.27,
-        "vol": 766667
-      },
-      "totalMove": 2.43,
-      "volVsAvg": -92.8,
-      "volSignal": "light",
-      "avgVolume20d": 10717798,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "CTSH",
-      "company": "Cognizant",
-      "price": 61.17,
-      "ma200": 56.49,
-      "vs200dPct": 8.3,
-      "rsi": 49.5,
-      "rsiLabel": {
-        "label": "49.5",
-        "level": "neutral"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 1.54,
-        "vol": 977000
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.69,
-        "vol": 3077200
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.18,
-        "vol": 314023
-      },
-      "totalMove": 2.41,
-      "volVsAvg": -93.6,
-      "volSignal": "light",
-      "avgVolume20d": 4922501,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "VRSN",
-      "company": "VeriSign",
-      "price": 346.27,
-      "ma200": 287.93,
-      "vs200dPct": 20.3,
-      "rsi": 68.5,
-      "rsiLabel": {
-        "label": "68.5",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 1.28,
-        "vol": 195200
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.29,
-        "vol": 369400
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.84,
-        "vol": 41363
-      },
-      "totalMove": 2.41,
-      "volVsAvg": -94.9,
-      "volSignal": "light",
-      "avgVolume20d": 814528,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "ORLY",
-      "company": "O'Reilly Automotive",
-      "price": 90.75,
-      "ma200": 89.69,
-      "vs200dPct": 1.2,
-      "rsi": 53.5,
-      "rsiLabel": {
-        "label": "53.5",
-        "level": "neutral"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 1.15,
-        "vol": 2345000
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 1.07,
-        "vol": 3301700
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.14,
-        "vol": 616302
-      },
-      "totalMove": 2.36,
-      "volVsAvg": -89.5,
-      "volSignal": "light",
-      "avgVolume20d": 5875500,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "ILMN",
-      "company": "Illumina",
-      "price": 237.34,
-      "ma200": 192.97,
-      "vs200dPct": 23.0,
-      "rsi": 60.8,
-      "rsiLabel": {
-        "label": "60.8",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 0.36,
-        "vol": 236700
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.61,
-        "vol": 641100
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 1.35,
-        "vol": 109798
-      },
-      "totalMove": 2.33,
-      "volVsAvg": -91.3,
-      "volSignal": "light",
-      "avgVolume20d": 1261954,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "ADP",
-      "company": "Automatic Data Processing",
-      "price": 319.78,
-      "ma200": 253.77,
-      "vs200dPct": 26.0,
-      "rsi": 61.5,
-      "rsiLabel": {
-        "label": "61.5",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 1.63,
-        "vol": 798100
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.52,
-        "vol": 947400
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.17,
-        "vol": 150072
-      },
-      "totalMove": 2.32,
-      "volVsAvg": -92.7,
-      "volSignal": "light",
-      "avgVolume20d": 2043238,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "MMM",
-      "company": "3M",
-      "price": 189.77,
-      "ma200": 164.77,
-      "vs200dPct": 15.2,
-      "rsi": 58.7,
-      "rsiLabel": {
-        "label": "58.7",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 0.81,
-        "vol": 846600
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 1.25,
-        "vol": 1906800
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.23,
-        "vol": 320499
-      },
-      "totalMove": 2.3,
-      "volVsAvg": -87.8,
-      "volSignal": "light",
-      "avgVolume20d": 2625174,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "EOG",
-      "company": "EOG Resources",
-      "price": 149.68,
-      "ma200": 141.75,
-      "vs200dPct": 5.6,
-      "rsi": 56.1,
-      "rsiLabel": {
-        "label": "56.1",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 0.92,
-        "vol": 867400
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.45,
-        "vol": 1987800
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.87,
-        "vol": 339435
-      },
-      "totalMove": 2.25,
-      "volVsAvg": -90.0,
-      "volSignal": "light",
-      "avgVolume20d": 3379301,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "XOM",
-      "company": "ExxonMobil",
-      "price": 162.74,
-      "ma200": 156.19,
-      "vs200dPct": 4.2,
-      "rsi": 56.5,
-      "rsiLabel": {
-        "label": "56.5",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 0.62,
-        "vol": 4939000
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.77,
-        "vol": 10271200
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.83,
-        "vol": 2094342
-      },
-      "totalMove": 2.22,
-      "volVsAvg": -83.8,
-      "volSignal": "light",
-      "avgVolume20d": 12939872,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "EG",
-      "company": "Everest Group",
-      "price": 406.58,
-      "ma200": 366.46,
-      "vs200dPct": 10.9,
-      "rsi": 53.6,
-      "rsiLabel": {
-        "label": "53.6",
-        "level": "neutral"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 1.39,
-        "vol": 124700
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.61,
-        "vol": 207700
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.22,
-        "vol": 21370
-      },
-      "totalMove": 2.21,
-      "volVsAvg": -94.8,
-      "volSignal": "light",
-      "avgVolume20d": 410983,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "NKE",
-      "company": "Nike",
-      "price": 33.74,
-      "ma200": 40.0,
-      "vs200dPct": -15.6,
-      "rsi": 46.5,
-      "rsiLabel": {
-        "label": "46.5",
-        "level": "neutral"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 0.85,
-        "vol": 8595800
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 1.2,
-        "vol": 19146500
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.15,
-        "vol": 4464087
-      },
-      "totalMove": 2.2,
-      "volVsAvg": -81.4,
-      "volSignal": "light",
-      "avgVolume20d": 24043299,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "BALL",
-      "company": "Ball Corp",
-      "price": 65.39,
-      "ma200": 61.08,
-      "vs200dPct": 7.1,
-      "rsi": 55.9,
-      "rsiLabel": {
-        "label": "55.9",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 1.25,
-        "vol": 620800
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.8,
-        "vol": 1085500
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.14,
-        "vol": 126652
-      },
-      "totalMove": 2.19,
-      "volVsAvg": -93.2,
-      "volSignal": "light",
-      "avgVolume20d": 1868022,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "PSX",
-      "company": "Phillips 66",
-      "price": 257.27,
-      "ma200": 216.28,
-      "vs200dPct": 19.0,
-      "rsi": 59.4,
-      "rsiLabel": {
-        "label": "59.4",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 0.42,
-        "vol": 826300
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.45,
-        "vol": 1187800
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 1.31,
-        "vol": 256757
-      },
-      "totalMove": 2.18,
-      "volVsAvg": -91.7,
-      "volSignal": "light",
-      "avgVolume20d": 3108647,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "ACN",
-      "company": "Accenture",
-      "price": 228.63,
-      "ma200": 190.4,
-      "vs200dPct": 20.1,
-      "rsi": 47.8,
-      "rsiLabel": {
-        "label": "47.8",
-        "level": "neutral"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 0.84,
-        "vol": 1235200
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.74,
-        "vol": 2195900
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.53,
-        "vol": 417630
-      },
-      "totalMove": 2.1,
-      "volVsAvg": -92.8,
-      "volSignal": "light",
-      "avgVolume20d": 5766626,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "NUE",
-      "company": "Nucor",
-      "price": 279.89,
-      "ma200": 239.34,
-      "vs200dPct": 16.9,
-      "rsi": 63.9,
-      "rsiLabel": {
-        "label": "63.9",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 0.61,
-        "vol": 523600
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 1.05,
-        "vol": 632000
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.44,
-        "vol": 100879
-      },
-      "totalMove": 2.1,
-      "volVsAvg": -92.8,
-      "volSignal": "light",
-      "avgVolume20d": 1391523,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "PKG",
-      "company": "Packaging Corp",
-      "price": 233.3,
-      "ma200": 229.46,
-      "vs200dPct": 1.7,
-      "rsi": 45.1,
-      "rsiLabel": {
-        "label": "45.1",
-        "level": "neutral"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 1.16,
-        "vol": 220100
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.58,
-        "vol": 446000
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.24,
-        "vol": 49417
-      },
-      "totalMove": 1.98,
-      "volVsAvg": -93.0,
-      "volSignal": "light",
-      "avgVolume20d": 705925,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "RSG",
-      "company": "Republic Services",
-      "price": 251.0,
-      "ma200": 221.39,
-      "vs200dPct": 13.4,
-      "rsi": 60.5,
-      "rsiLabel": {
-        "label": "60.5",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 0.82,
-        "vol": 459000
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.95,
-        "vol": 1268600
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.08,
-        "vol": 79646
-      },
-      "totalMove": 1.85,
-      "volVsAvg": -93.8,
-      "volSignal": "light",
-      "avgVolume20d": 1288822,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "PRU",
-      "company": "Prudential Financial",
-      "price": 112.07,
-      "ma200": 109.15,
-      "vs200dPct": 2.7,
-      "rsi": 48.3,
-      "rsiLabel": {
-        "label": "48.3",
-        "level": "neutral"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 1.14,
-        "vol": 580100
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.59,
-        "vol": 809800
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.1,
-        "vol": 122759
-      },
-      "totalMove": 1.83,
-      "volVsAvg": -93.0,
-      "volSignal": "light",
-      "avgVolume20d": 1760447,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "ROP",
-      "company": "Roper Technologies",
-      "price": 454.76,
-      "ma200": 386.03,
-      "vs200dPct": 17.8,
-      "rsi": 46.0,
-      "rsiLabel": {
-        "label": "46.0",
-        "level": "neutral"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 1.23,
-        "vol": 205200
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.58,
-        "vol": 345300
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.0,
-        "vol": 29687
-      },
-      "totalMove": 1.81,
-      "volVsAvg": -95.8,
-      "volSignal": "light",
-      "avgVolume20d": 705409,
+      "avgVolume20d": 6283270,
       "allDown": false,
       "allUp": true,
       "signal": {
@@ -1967,33 +4007,33 @@
     {
       "ticker": "PAYC",
       "company": "Paycom",
-      "price": 248.87,
-      "ma200": 186.44,
-      "vs200dPct": 33.5,
-      "rsi": 52.9,
+      "price": 252.68,
+      "ma200": 187.1,
+      "vs200dPct": 35.1,
+      "rsi": 56.5,
       "rsiLabel": {
-        "label": "52.9",
-        "level": "neutral"
+        "label": "56.5",
+        "level": "strong"
       },
       "day1": {
-        "date": "2026-12-24",
-        "pct": 0.45,
-        "vol": 138500
-      },
-      "day2": {
         "date": "2026-12-28",
         "pct": 1.31,
         "vol": 346000
       },
-      "day3": {
+      "day2": {
         "date": "2026-12-29",
-        "pct": 0.04,
-        "vol": 48753
+        "pct": 0.84,
+        "vol": 364700
       },
-      "totalMove": 1.8,
-      "volVsAvg": -95.3,
+      "day3": {
+        "date": "2026-12-30",
+        "pct": 0.72,
+        "vol": 38061
+      },
+      "totalMove": 2.87,
+      "volVsAvg": -94.9,
       "volSignal": "light",
-      "avgVolume20d": 1040007,
+      "avgVolume20d": 752663,
       "allDown": false,
       "allUp": true,
       "signal": {
@@ -2005,115 +4045,35 @@
       }
     },
     {
-      "ticker": "TYL",
-      "company": "Tyler Technologies",
-      "price": 412.22,
-      "ma200": 346.25,
-      "vs200dPct": 19.1,
-      "rsi": 52.8,
+      "ticker": "VRSN",
+      "company": "VeriSign",
+      "price": 351.54,
+      "ma200": 288.5,
+      "vs200dPct": 21.9,
+      "rsi": 71.5,
       "rsiLabel": {
-        "label": "52.8",
-        "level": "neutral"
+        "label": "71.5",
+        "level": "overbought"
       },
       "day1": {
-        "date": "2026-12-24",
-        "pct": 1.02,
-        "vol": 100300
+        "date": "2026-12-28",
+        "pct": 0.29,
+        "vol": 369400
       },
       "day2": {
-        "date": "2026-12-28",
-        "pct": 0.71,
-        "vol": 257500
+        "date": "2026-12-29",
+        "pct": 1.68,
+        "vol": 427300
       },
       "day3": {
-        "date": "2026-12-29",
-        "pct": 0.01,
-        "vol": 19437
+        "date": "2026-12-30",
+        "pct": 0.68,
+        "vol": 36242
       },
-      "totalMove": 1.75,
-      "volVsAvg": -96.8,
+      "totalMove": 2.66,
+      "volVsAvg": -95.2,
       "volSignal": "light",
-      "avgVolume20d": 606226,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "PGR",
-      "company": "Progressive",
-      "price": 231.33,
-      "ma200": 213.91,
-      "vs200dPct": 8.1,
-      "rsi": 56.2,
-      "rsiLabel": {
-        "label": "56.2",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 1.31,
-        "vol": 1117800
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.28,
-        "vol": 1356600
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.1,
-        "vol": 116445
-      },
-      "totalMove": 1.69,
-      "volVsAvg": -95.5,
-      "volSignal": "light",
-      "avgVolume20d": 2588102,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "CSX",
-      "company": "CSX Corp",
-      "price": 49.9,
-      "ma200": 47.45,
-      "vs200dPct": 5.2,
-      "rsi": 53.4,
-      "rsiLabel": {
-        "label": "53.4",
-        "level": "neutral"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 0.86,
-        "vol": 3552800
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.63,
-        "vol": 6245000
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.17,
-        "vol": 810199
-      },
-      "totalMove": 1.65,
-      "volVsAvg": -92.0,
-      "volSignal": "light",
-      "avgVolume20d": 10146444,
+      "avgVolume20d": 755302,
       "allDown": false,
       "allUp": true,
       "signal": {
@@ -2127,553 +4087,33 @@
     {
       "ticker": "HUM",
       "company": "Humana",
-      "price": 441.06,
-      "ma200": 351.45,
-      "vs200dPct": 25.5,
-      "rsi": 58.8,
+      "price": 446.36,
+      "ma200": 352.86,
+      "vs200dPct": 26.5,
+      "rsi": 60.9,
       "rsiLabel": {
-        "label": "58.8",
+        "label": "60.9",
         "level": "strong"
       },
       "day1": {
-        "date": "2026-12-24",
-        "pct": 0.28,
-        "vol": 294400
-      },
-      "day2": {
         "date": "2026-12-28",
         "pct": 1.1,
         "vol": 563400
       },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.26,
-        "vol": 92029
-      },
-      "totalMove": 1.65,
-      "volVsAvg": -92.5,
-      "volSignal": "light",
-      "avgVolume20d": 1228426,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "AFL",
-      "company": "Aflac",
-      "price": 117.13,
-      "ma200": 116.99,
-      "vs200dPct": 0.1,
-      "rsi": 44.5,
-      "rsiLabel": {
-        "label": "44.5",
-        "level": "weak"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 0.89,
-        "vol": 1252600
-      },
       "day2": {
-        "date": "2026-12-28",
-        "pct": 0.51,
-        "vol": 1447400
+        "date": "2026-12-29",
+        "pct": 1.27,
+        "vol": 1134600
       },
       "day3": {
-        "date": "2026-12-29",
-        "pct": 0.21,
-        "vol": 203677
+        "date": "2026-12-30",
+        "pct": 0.2,
+        "vol": 101698
       },
-      "totalMove": 1.61,
-      "volVsAvg": -91.2,
+      "totalMove": 2.57,
+      "volVsAvg": -91.6,
       "volSignal": "light",
-      "avgVolume20d": 2310408,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "TSN",
-      "company": "Tyson Foods",
-      "price": 64.12,
-      "ma200": 58.55,
-      "vs200dPct": 9.5,
-      "rsi": 62.3,
-      "rsiLabel": {
-        "label": "62.3",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 0.92,
-        "vol": 1481400
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.63,
-        "vol": 1748800
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.06,
-        "vol": 174318
-      },
-      "totalMove": 1.61,
-      "volVsAvg": -95.1,
-      "volSignal": "light",
-      "avgVolume20d": 3571235,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "HON",
-      "company": "Honeywell",
-      "price": 235.43,
-      "ma200": 225.6,
-      "vs200dPct": 4.4,
-      "rsi": 60.2,
-      "rsiLabel": {
-        "label": "60.2",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 1.15,
-        "vol": 783500
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.18,
-        "vol": 1193900
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.23,
-        "vol": 144538
-      },
-      "totalMove": 1.55,
-      "volVsAvg": -93.8,
-      "volSignal": "light",
-      "avgVolume20d": 2316086,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "NSC",
-      "company": "Norfolk Southern",
-      "price": 334.81,
-      "ma200": 317.9,
-      "vs200dPct": 5.3,
-      "rsi": 59.9,
-      "rsiLabel": {
-        "label": "59.9",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 0.81,
-        "vol": 324900
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.66,
-        "vol": 435100
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.05,
-        "vol": 34174
-      },
-      "totalMove": 1.52,
-      "volVsAvg": -96.1,
-      "volSignal": "light",
-      "avgVolume20d": 883158,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "TJX",
-      "company": "TJX Companies",
-      "price": 141.06,
-      "ma200": 146.93,
-      "vs200dPct": -4.0,
-      "rsi": 55.3,
-      "rsiLabel": {
-        "label": "55.3",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 0.46,
-        "vol": 1758800
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.83,
-        "vol": 4204800
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.23,
-        "vol": 480476
-      },
-      "totalMove": 1.52,
-      "volVsAvg": -92.6,
-      "volSignal": "light",
-      "avgVolume20d": 6482003,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "UPS",
-      "company": "UPS",
-      "price": 115.7,
-      "ma200": 102.34,
-      "vs200dPct": 13.1,
-      "rsi": 62.0,
-      "rsiLabel": {
-        "label": "62.0",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 1.01,
-        "vol": 1414900
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.23,
-        "vol": 2681200
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.27,
-        "vol": 524298
-      },
-      "totalMove": 1.5,
-      "volVsAvg": -88.3,
-      "volSignal": "light",
-      "avgVolume20d": 4481689,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "AXP",
-      "company": "American Express",
-      "price": 306.94,
-      "ma200": 319.63,
-      "vs200dPct": -4.0,
-      "rsi": 50.8,
-      "rsiLabel": {
-        "label": "50.8",
-        "level": "neutral"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 1.36,
-        "vol": 1095600
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.07,
-        "vol": 2094400
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.03,
-        "vol": 311606
-      },
-      "totalMove": 1.45,
-      "volVsAvg": -88.8,
-      "volSignal": "light",
-      "avgVolume20d": 2775295,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "EMN",
-      "company": "Eastman Chemical",
-      "price": 56.51,
-      "ma200": 66.56,
-      "vs200dPct": -15.1,
-      "rsi": 43.7,
-      "rsiLabel": {
-        "label": "43.7",
-        "level": "weak"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 0.27,
-        "vol": 810800
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.84,
-        "vol": 865600
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.34,
-        "vol": 133253
-      },
-      "totalMove": 1.45,
-      "volVsAvg": -90.9,
-      "volSignal": "light",
-      "avgVolume20d": 1464942,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "BDX",
-      "company": "Becton Dickinson",
-      "price": 213.68,
-      "ma200": 173.05,
-      "vs200dPct": 23.5,
-      "rsi": 56.8,
-      "rsiLabel": {
-        "label": "56.8",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 0.85,
-        "vol": 389200
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.3,
-        "vol": 1003600
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.3,
-        "vol": 140897
-      },
-      "totalMove": 1.44,
-      "volVsAvg": -90.9,
-      "volSignal": "light",
-      "avgVolume20d": 1542374,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "ANET",
-      "company": "Arista Networks",
-      "price": 235.02,
-      "ma200": 176.83,
-      "vs200dPct": 32.9,
-      "rsi": 69.6,
-      "rsiLabel": {
-        "label": "69.6",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 1.17,
-        "vol": 3493700
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.06,
-        "vol": 5472100
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.14,
-        "vol": 806894
-      },
-      "totalMove": 1.38,
-      "volVsAvg": -88.6,
-      "volSignal": "light",
-      "avgVolume20d": 7100109,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "EXPD",
-      "company": "Expeditors Intl",
-      "price": 204.0,
-      "ma200": 175.08,
-      "vs200dPct": 16.5,
-      "rsi": 58.9,
-      "rsiLabel": {
-        "label": "58.9",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 0.77,
-        "vol": 237500
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.39,
-        "vol": 524500
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.14,
-        "vol": 47099
-      },
-      "totalMove": 1.31,
-      "volVsAvg": -95.1,
-      "volSignal": "light",
-      "avgVolume20d": 966519,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "ROL",
-      "company": "Rollins",
-      "price": 38.81,
-      "ma200": 41.91,
-      "vs200dPct": -7.4,
-      "rsi": 60.8,
-      "rsiLabel": {
-        "label": "60.8",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 0.97,
-        "vol": 1264000
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.1,
-        "vol": 2590500
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.25,
-        "vol": 324363
-      },
-      "totalMove": 1.31,
-      "volVsAvg": -92.5,
-      "volSignal": "light",
-      "avgVolume20d": 4303353,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "MCD",
-      "company": "McDonald's",
-      "price": 288.56,
-      "ma200": 271.0,
-      "vs200dPct": 6.5,
-      "rsi": 64.6,
-      "rsiLabel": {
-        "label": "64.6",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 0.77,
-        "vol": 1344900
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.27,
-        "vol": 2190600
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.26,
-        "vol": 388734
-      },
-      "totalMove": 1.3,
-      "volVsAvg": -89.9,
-      "volSignal": "light",
-      "avgVolume20d": 3853946,
+      "avgVolume20d": 1215144,
       "allDown": false,
       "allUp": true,
       "signal": {
@@ -2687,73 +4127,33 @@
     {
       "ticker": "EPAM",
       "company": "EPAM Systems",
-      "price": 157.75,
-      "ma200": 118.99,
-      "vs200dPct": 32.6,
-      "rsi": 54.5,
+      "price": 160.19,
+      "ma200": 119.11,
+      "vs200dPct": 34.5,
+      "rsi": 57.9,
       "rsiLabel": {
-        "label": "54.5",
-        "level": "neutral"
+        "label": "57.9",
+        "level": "strong"
       },
       "day1": {
-        "date": "2026-12-24",
-        "pct": 0.52,
-        "vol": 161800
-      },
-      "day2": {
         "date": "2026-12-28",
         "pct": 0.53,
         "vol": 537100
       },
-      "day3": {
+      "day2": {
         "date": "2026-12-29",
-        "pct": 0.18,
-        "vol": 59898
-      },
-      "totalMove": 1.23,
-      "volVsAvg": -93.6,
-      "volSignal": "light",
-      "avgVolume20d": 933229,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "ICE",
-      "company": "Intercontinental Exchange",
-      "price": 182.38,
-      "ma200": 156.03,
-      "vs200dPct": 16.9,
-      "rsi": 63.2,
-      "rsiLabel": {
-        "label": "63.2",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
         "pct": 0.9,
-        "vol": 1368100
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.09,
-        "vol": 1257700
+        "vol": 382800
       },
       "day3": {
-        "date": "2026-12-29",
-        "pct": 0.19,
-        "vol": 214453
+        "date": "2026-12-30",
+        "pct": 0.82,
+        "vol": 18966
       },
-      "totalMove": 1.17,
-      "volVsAvg": -93.5,
+      "totalMove": 2.25,
+      "volVsAvg": -97.9,
       "volSignal": "light",
-      "avgVolume20d": 3274797,
+      "avgVolume20d": 900288,
       "allDown": false,
       "allUp": true,
       "signal": {
@@ -2765,75 +4165,35 @@
       }
     },
     {
-      "ticker": "MCK",
-      "company": "McKesson",
-      "price": 1099.16,
-      "ma200": 893.09,
-      "vs200dPct": 23.1,
-      "rsi": 62.7,
+      "ticker": "TSN",
+      "company": "Tyson Foods",
+      "price": 65.02,
+      "ma200": 58.57,
+      "vs200dPct": 11.0,
+      "rsi": 66.5,
       "rsiLabel": {
-        "label": "62.7",
+        "label": "66.5",
         "level": "strong"
       },
       "day1": {
-        "date": "2026-12-24",
-        "pct": 0.59,
-        "vol": 114600
+        "date": "2026-12-28",
+        "pct": 0.63,
+        "vol": 1748800
       },
       "day2": {
-        "date": "2026-12-28",
-        "pct": 0.52,
-        "vol": 290900
-      },
-      "day3": {
         "date": "2026-12-29",
-        "pct": 0.06,
-        "vol": 43972
-      },
-      "totalMove": 1.16,
-      "volVsAvg": -93.1,
-      "volSignal": "light",
-      "avgVolume20d": 635228,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "MSI",
-      "company": "Motorola Solutions",
-      "price": 570.98,
-      "ma200": 457.86,
-      "vs200dPct": 24.7,
-      "rsi": 69.5,
-      "rsiLabel": {
-        "label": "69.5",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
         "pct": 0.73,
-        "vol": 348600
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.19,
-        "vol": 461500
+        "vol": 2209000
       },
       "day3": {
-        "date": "2026-12-29",
-        "pct": 0.21,
-        "vol": 55695
+        "date": "2026-12-30",
+        "pct": 0.73,
+        "vol": 164763
       },
-      "totalMove": 1.13,
-      "volVsAvg": -94.4,
+      "totalMove": 2.09,
+      "volVsAvg": -95.3,
       "volSignal": "light",
-      "avgVolume20d": 986084,
+      "avgVolume20d": 3479888,
       "allDown": false,
       "allUp": true,
       "signal": {
@@ -2847,73 +4207,33 @@
     {
       "ticker": "CBOE",
       "company": "Cboe Global Markets",
-      "price": 377.2,
-      "ma200": 308.08,
-      "vs200dPct": 22.4,
-      "rsi": 59.2,
+      "price": 380.37,
+      "ma200": 308.55,
+      "vs200dPct": 23.3,
+      "rsi": 61.3,
       "rsiLabel": {
-        "label": "59.2",
+        "label": "61.3",
         "level": "strong"
       },
       "day1": {
-        "date": "2026-12-24",
-        "pct": 0.07,
-        "vol": 417900
-      },
-      "day2": {
         "date": "2026-12-28",
         "pct": 0.57,
         "vol": 465800
       },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.45,
-        "vol": 55947
-      },
-      "totalMove": 1.1,
-      "volVsAvg": -92.9,
-      "volSignal": "light",
-      "avgVolume20d": 785672,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "TRV",
-      "company": "Travelers",
-      "price": 387.21,
-      "ma200": 347.76,
-      "vs200dPct": 11.3,
-      "rsi": 48.6,
-      "rsiLabel": {
-        "label": "48.6",
-        "level": "neutral"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 0.74,
-        "vol": 358800
-      },
       "day2": {
-        "date": "2026-12-28",
-        "pct": 0.18,
-        "vol": 682200
+        "date": "2026-12-29",
+        "pct": 1.16,
+        "vol": 777200
       },
       "day3": {
-        "date": "2026-12-29",
-        "pct": 0.14,
-        "vol": 90234
+        "date": "2026-12-30",
+        "pct": 0.13,
+        "vol": 36804
       },
-      "totalMove": 1.06,
-      "volVsAvg": -94.1,
+      "totalMove": 1.87,
+      "volVsAvg": -95.3,
       "volSignal": "light",
-      "avgVolume20d": 1522131,
+      "avgVolume20d": 783040,
       "allDown": false,
       "allUp": true,
       "signal": {
@@ -2925,115 +4245,115 @@
       }
     },
     {
-      "ticker": "VZ",
-      "company": "Verizon",
-      "price": 51.38,
-      "ma200": 46.15,
-      "vs200dPct": 11.3,
-      "rsi": 73.6,
+      "ticker": "TYL",
+      "company": "Tyler Technologies",
+      "price": 416.25,
+      "ma200": 346.6,
+      "vs200dPct": 20.1,
+      "rsi": 55.7,
       "rsiLabel": {
-        "label": "73.6",
-        "level": "overbought"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 0.85,
-        "vol": 8198900
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.08,
-        "vol": 13140200
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.1,
-        "vol": 1591293
-      },
-      "totalMove": 1.02,
-      "volVsAvg": -92.2,
-      "volSignal": "light",
-      "avgVolume20d": 20487834,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "CB",
-      "company": "Chubb",
-      "price": 364.04,
-      "ma200": 341.34,
-      "vs200dPct": 6.7,
-      "rsi": 51.5,
-      "rsiLabel": {
-        "label": "51.5",
-        "level": "neutral"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 0.7,
-        "vol": 383900
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.22,
-        "vol": 817500
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.07,
-        "vol": 107537
-      },
-      "totalMove": 0.99,
-      "volVsAvg": -94.0,
-      "volSignal": "light",
-      "avgVolume20d": 1783561,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "ABBV",
-      "company": "AbbVie",
-      "price": 293.59,
-      "ma200": 248.27,
-      "vs200dPct": 18.3,
-      "rsi": 58.2,
-      "rsiLabel": {
-        "label": "58.2",
+        "label": "55.7",
         "level": "strong"
       },
       "day1": {
-        "date": "2026-12-24",
-        "pct": 0.65,
-        "vol": 1260100
+        "date": "2026-12-28",
+        "pct": 0.71,
+        "vol": 257500
       },
       "day2": {
-        "date": "2026-12-28",
-        "pct": 0.2,
-        "vol": 3508500
+        "date": "2026-12-29",
+        "pct": 0.74,
+        "vol": 251900
       },
       "day3": {
-        "date": "2026-12-29",
-        "pct": 0.13,
-        "vol": 321324
+        "date": "2026-12-30",
+        "pct": 0.26,
+        "vol": 15635
       },
-      "totalMove": 0.98,
-      "volVsAvg": -93.8,
+      "totalMove": 1.7,
+      "volVsAvg": -97.3,
       "volSignal": "light",
-      "avgVolume20d": 5193961,
+      "avgVolume20d": 585066,
+      "allDown": false,
+      "allUp": true,
+      "signal": {
+        "name": "Weak Rally",
+        "strength": 1,
+        "color": "muted",
+        "icon": "\u2014",
+        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
+      }
+    },
+    {
+      "ticker": "MCK",
+      "company": "McKesson",
+      "price": 1109.68,
+      "ma200": 893.97,
+      "vs200dPct": 24.1,
+      "rsi": 65.4,
+      "rsiLabel": {
+        "label": "65.4",
+        "level": "strong"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": 0.52,
+        "vol": 290900
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": 0.76,
+        "vol": 381900
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": 0.26,
+        "vol": 20279
+      },
+      "totalMove": 1.53,
+      "volVsAvg": -96.7,
+      "volSignal": "light",
+      "avgVolume20d": 607228,
+      "allDown": false,
+      "allUp": true,
+      "signal": {
+        "name": "Weak Rally",
+        "strength": 1,
+        "color": "muted",
+        "icon": "\u2014",
+        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
+      }
+    },
+    {
+      "ticker": "ADP",
+      "company": "Automatic Data Processing",
+      "price": 322.24,
+      "ma200": 254.37,
+      "vs200dPct": 26.7,
+      "rsi": 63.6,
+      "rsiLabel": {
+        "label": "63.6",
+        "level": "strong"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": 0.52,
+        "vol": 947400
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": 0.66,
+        "vol": 1163400
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": 0.27,
+        "vol": 76905
+      },
+      "totalMove": 1.46,
+      "volVsAvg": -96.1,
+      "volSignal": "light",
+      "avgVolume20d": 1961975,
       "allDown": false,
       "allUp": true,
       "signal": {
@@ -3047,33 +4367,353 @@
     {
       "ticker": "CAH",
       "company": "Cardinal Health",
-      "price": 280.51,
-      "ma200": 232.22,
-      "vs200dPct": 20.8,
-      "rsi": 66.3,
+      "price": 282.76,
+      "ma200": 232.56,
+      "vs200dPct": 21.6,
+      "rsi": 68.6,
       "rsiLabel": {
-        "label": "66.3",
+        "label": "68.6",
         "level": "strong"
       },
       "day1": {
-        "date": "2026-12-24",
-        "pct": 0.27,
-        "vol": 377900
-      },
-      "day2": {
         "date": "2026-12-28",
         "pct": 0.33,
         "vol": 1674100
       },
-      "day3": {
+      "day2": {
         "date": "2026-12-29",
-        "pct": 0.26,
-        "vol": 127083
+        "pct": 0.83,
+        "vol": 1559300
       },
-      "totalMove": 0.86,
-      "volVsAvg": -93.4,
+      "day3": {
+        "date": "2026-12-30",
+        "pct": 0.23,
+        "vol": 40584
+      },
+      "totalMove": 1.4,
+      "volVsAvg": -97.8,
       "volSignal": "light",
-      "avgVolume20d": 1939599,
+      "avgVolume20d": 1812229,
+      "allDown": false,
+      "allUp": true,
+      "signal": {
+        "name": "Weak Rally",
+        "strength": 1,
+        "color": "muted",
+        "icon": "\u2014",
+        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
+      }
+    },
+    {
+      "ticker": "MAR",
+      "company": "Marriott",
+      "price": 409.14,
+      "ma200": 372.12,
+      "vs200dPct": 9.9,
+      "rsi": 50.2,
+      "rsiLabel": {
+        "label": "50.2",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": 0.66,
+        "vol": 839200
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": 0.63,
+        "vol": 745700
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": 0.12,
+        "vol": 50744
+      },
+      "totalMove": 1.4,
+      "volVsAvg": -96.7,
+      "volSignal": "light",
+      "avgVolume20d": 1516462,
+      "allDown": false,
+      "allUp": true,
+      "signal": {
+        "name": "Weak Rally",
+        "strength": 1,
+        "color": "muted",
+        "icon": "\u2014",
+        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
+      }
+    },
+    {
+      "ticker": "SYY",
+      "company": "Sysco",
+      "price": 79.53,
+      "ma200": 78.57,
+      "vs200dPct": 1.2,
+      "rsi": 52.4,
+      "rsiLabel": {
+        "label": "52.4",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": 1.08,
+        "vol": 3122200
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": 0.08,
+        "vol": 3393700
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": 0.04,
+        "vol": 109452
+      },
+      "totalMove": 1.2,
+      "volVsAvg": -97.1,
+      "volSignal": "light",
+      "avgVolume20d": 3789032,
+      "allDown": false,
+      "allUp": true,
+      "signal": {
+        "name": "Weak Rally",
+        "strength": 1,
+        "color": "muted",
+        "icon": "\u2014",
+        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
+      }
+    },
+    {
+      "ticker": "ROL",
+      "company": "Rollins",
+      "price": 39.12,
+      "ma200": 41.84,
+      "vs200dPct": -6.5,
+      "rsi": 62.6,
+      "rsiLabel": {
+        "label": "62.6",
+        "level": "strong"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": 0.1,
+        "vol": 2590500
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": 0.83,
+        "vol": 2468300
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": 0.22,
+        "vol": 275854
+      },
+      "totalMove": 1.15,
+      "volVsAvg": -93.5,
+      "volSignal": "light",
+      "avgVolume20d": 4228072,
+      "allDown": false,
+      "allUp": true,
+      "signal": {
+        "name": "Weak Rally",
+        "strength": 1,
+        "color": "muted",
+        "icon": "\u2014",
+        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
+      }
+    },
+    {
+      "ticker": "EG",
+      "company": "Everest Group",
+      "price": 407.43,
+      "ma200": 366.92,
+      "vs200dPct": 11.0,
+      "rsi": 54.4,
+      "rsiLabel": {
+        "label": "54.4",
+        "level": "neutral"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": 0.61,
+        "vol": 207700
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": 0.28,
+        "vol": 243500
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": 0.15,
+        "vol": 9476
+      },
+      "totalMove": 1.03,
+      "volVsAvg": -97.6,
+      "volSignal": "light",
+      "avgVolume20d": 401738,
+      "allDown": false,
+      "allUp": true,
+      "signal": {
+        "name": "Weak Rally",
+        "strength": 1,
+        "color": "muted",
+        "icon": "\u2014",
+        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
+      }
+    },
+    {
+      "ticker": "MSI",
+      "company": "Motorola Solutions",
+      "price": 574.21,
+      "ma200": 458.42,
+      "vs200dPct": 25.3,
+      "rsi": 71.0,
+      "rsiLabel": {
+        "label": "71.0",
+        "level": "overbought"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": 0.19,
+        "vol": 461500
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": 0.69,
+        "vol": 439400
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": 0.08,
+        "vol": 26211
+      },
+      "totalMove": 0.97,
+      "volVsAvg": -97.2,
+      "volSignal": "light",
+      "avgVolume20d": 937520,
+      "allDown": false,
+      "allUp": true,
+      "signal": {
+        "name": "Weak Rally",
+        "strength": 1,
+        "color": "muted",
+        "icon": "\u2014",
+        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
+      }
+    },
+    {
+      "ticker": "BRK-B",
+      "company": "Berkshire Hathaway",
+      "price": 591.81,
+      "ma200": 512.89,
+      "vs200dPct": 15.4,
+      "rsi": 66.7,
+      "rsiLabel": {
+        "label": "66.7",
+        "level": "strong"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": 0.23,
+        "vol": 3226500
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": 0.29,
+        "vol": 2313800
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": 0.16,
+        "vol": 308945
+      },
+      "totalMove": 0.67,
+      "volVsAvg": -93.6,
+      "volSignal": "light",
+      "avgVolume20d": 4825307,
+      "allDown": false,
+      "allUp": true,
+      "signal": {
+        "name": "Weak Rally",
+        "strength": 1,
+        "color": "muted",
+        "icon": "\u2014",
+        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
+      }
+    },
+    {
+      "ticker": "PWR",
+      "company": "Quanta Services",
+      "price": 672.13,
+      "ma200": 645.76,
+      "vs200dPct": 4.1,
+      "rsi": 59.9,
+      "rsiLabel": {
+        "label": "59.9",
+        "level": "strong"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": 0.19,
+        "vol": 565400
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": 0.01,
+        "vol": 490700
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": 0.44,
+        "vol": 23439
+      },
+      "totalMove": 0.64,
+      "volVsAvg": -98.1,
+      "volSignal": "light",
+      "avgVolume20d": 1242776,
+      "allDown": false,
+      "allUp": true,
+      "signal": {
+        "name": "Weak Rally",
+        "strength": 1,
+        "color": "muted",
+        "icon": "\u2014",
+        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
+      }
+    },
+    {
+      "ticker": "VZ",
+      "company": "Verizon",
+      "price": 51.53,
+      "ma200": 46.16,
+      "vs200dPct": 11.6,
+      "rsi": 74.3,
+      "rsiLabel": {
+        "label": "74.3",
+        "level": "overbought"
+      },
+      "day1": {
+        "date": "2026-12-28",
+        "pct": 0.08,
+        "vol": 13140200
+      },
+      "day2": {
+        "date": "2026-12-29",
+        "pct": 0.23,
+        "vol": 11114900
+      },
+      "day3": {
+        "date": "2026-12-30",
+        "pct": 0.17,
+        "vol": 1202114
+      },
+      "totalMove": 0.48,
+      "volVsAvg": -94.1,
+      "volSignal": "light",
+      "avgVolume20d": 20264590,
       "allDown": false,
       "allUp": true,
       "signal": {
@@ -3087,113 +4727,33 @@
     {
       "ticker": "AIZ",
       "company": "Assurant",
-      "price": 305.88,
-      "ma200": 269.51,
-      "vs200dPct": 13.5,
-      "rsi": 50.4,
+      "price": 306.11,
+      "ma200": 269.94,
+      "vs200dPct": 13.4,
+      "rsi": 50.8,
       "rsiLabel": {
-        "label": "50.4",
+        "label": "50.8",
         "level": "neutral"
       },
       "day1": {
-        "date": "2026-12-24",
-        "pct": 0.54,
-        "vol": 90600
-      },
-      "day2": {
         "date": "2026-12-28",
         "pct": 0.09,
         "vol": 240500
       },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.06,
-        "vol": 23091
-      },
-      "totalMove": 0.69,
-      "volVsAvg": -93.9,
-      "volSignal": "light",
-      "avgVolume20d": 378534,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "COST",
-      "company": "Costco",
-      "price": 1053.33,
-      "ma200": 961.88,
-      "vs200dPct": 9.5,
-      "rsi": 52.0,
-      "rsiLabel": {
-        "label": "52.0",
-        "level": "neutral"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 0.5,
-        "vol": 757500
-      },
       "day2": {
-        "date": "2026-12-28",
-        "pct": 0.12,
-        "vol": 1185200
+        "date": "2026-12-29",
+        "pct": 0.13,
+        "vol": 237500
       },
       "day3": {
-        "date": "2026-12-29",
-        "pct": 0.02,
-        "vol": 192126
+        "date": "2026-12-30",
+        "pct": 0.01,
+        "vol": 6351
       },
-      "totalMove": 0.65,
-      "volVsAvg": -90.8,
+      "totalMove": 0.23,
+      "volVsAvg": -98.3,
       "volSignal": "light",
-      "avgVolume20d": 2083416,
-      "allDown": false,
-      "allUp": true,
-      "signal": {
-        "name": "Weak Rally",
-        "strength": 1,
-        "color": "muted",
-        "icon": "\u2014",
-        "reason": "Up streak on light volume. Low conviction \u2014 may stall or reverse."
-      }
-    },
-    {
-      "ticker": "DGX",
-      "company": "Quest Diagnostics",
-      "price": 271.52,
-      "ma200": 224.48,
-      "vs200dPct": 21.0,
-      "rsi": 61.2,
-      "rsiLabel": {
-        "label": "61.2",
-        "level": "strong"
-      },
-      "day1": {
-        "date": "2026-12-24",
-        "pct": 0.27,
-        "vol": 218400
-      },
-      "day2": {
-        "date": "2026-12-28",
-        "pct": 0.08,
-        "vol": 387200
-      },
-      "day3": {
-        "date": "2026-12-29",
-        "pct": 0.04,
-        "vol": 50362
-      },
-      "totalMove": 0.38,
-      "volVsAvg": -94.2,
-      "volSignal": "light",
-      "avgVolume20d": 870068,
+      "avgVolume20d": 363167,
       "allDown": false,
       "allUp": true,
       "signal": {
